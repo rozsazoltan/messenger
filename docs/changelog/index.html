@@ -28,6 +28,42 @@
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../seo-pages.css" />
     <script src="../app.js" defer></script>
+    <meta property="og:site_name" content="Messenger Next" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://messengerdesktop.vercel.app/assets/og/9c00bb62b5d3cc00b33f.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Changelog | Messenger Next" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Messenger Next Changelog" />
+    <meta
+      name="twitter:description"
+      content="Messenger Next release history, including preview builds, desktop notification controls, updates, and stability improvements."
+    />
+    <meta
+      name="twitter:image"
+      content="https://messengerdesktop.vercel.app/assets/og/9c00bb62b5d3cc00b33f.png"
+    />
+    <meta name="twitter:image:alt" content="Changelog | Messenger Next" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Changelog",
+        "description": "Messenger Next release history, including preview builds, desktop notification controls, updates, and stability improvements.",
+        "url": "https://messengerdesktop.vercel.app/changelog",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Messenger Next",
+          "url": "https://messengerdesktop.vercel.app/"
+        }
+      }
+    </script>
   </head>
   <body class="seo-page-body changelog-page">
     <a class="skip-link" href="#content">Skip to content</a>
@@ -39,16 +75,210 @@
         </a>
         <div class="header-actions">
           <nav class="header-nav" aria-label="Site navigation">
-            <a href="/download">Download</a>
-            <a href="/#guide">Guide</a>
-            <a href="/changelog" aria-current="page">Changelog</a>
-            <a href="/faq">FAQ</a>
-            <a href="/privacy">Privacy</a>
-            <a href="/developers">Developers</a>
-            <a href="/team">Team</a>
-            <a href="https://github.com/rozsazoltan/messenger/discussions"
-              >Community</a
-            >
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-explore"
+                aria-haspopup="true"
+              >
+                <span>Explore</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-explore" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger Next</p>
+                      <h2>A focused Messenger desktop.</h2>
+                      <p>
+                        Free, ad-free, and Facebook-noise-free. Start clean,
+                        then add only the extras you need from the community
+                        marketplace.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Install</p>
+                        <a href="/windows">Windows</a>
+                        <a href="/macos">macOS</a>
+                        <a href="/linux">Linux</a>
+                        <a href="/changelog">Changelog</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Learn</p>
+                        <a href="/#guide">Guide</a>
+                        <a href="/faq">FAQ</a>
+                        <a href="/privacy">Privacy</a>
+                        <a href="/developers">Developers</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Community</p>
+                        <a href="/team">Team</a>
+                        <a
+                          href="https://github.com/rozsazoltan/messenger/discussions"
+                          >Discussions</a
+                        >
+                        <a href="/blog">Blog</a>
+                        <a href="/blog/topics/safety">Messenger safety</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a
+                      class="mega-feature"
+                      href="/download"
+                      data-nav-label="Download"
+                    >
+                      <img
+                        src="/assets/photos/el-nido.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker"
+                          >Free and noise-free</span
+                        >
+                        <strong>Download Messenger Next</strong>
+                        <span class="mega-feature-link"
+                          >Get the app <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/#guide"
+                      data-nav-label="Guide"
+                    >
+                      <img
+                        src="/assets/photos/lake-braies.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Quick guide</span>
+                        <strong>Everything in one clean window</strong>
+                        <span class="mega-feature-link"
+                          >Read the guide
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-blog"
+                aria-haspopup="true"
+              >
+                <span>Blog</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-blog" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger blog</p>
+                      <h2>Using Messenger on desktop</h2>
+                      <p>
+                        Find a setup guide, compare apps or learn how to spot a
+                        scam.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Guides</p>
+                        <a href="/blog/topics/guides">All guides</a
+                        ><a href="/blog/messenger-without-facebook-feed"
+                          >Open your inbox</a
+                        ><a href="/blog/install-messenger-web-app"
+                          >Create a desktop shortcut</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Comparisons</p>
+                        <a href="/blog/topics/comparisons">All comparisons</a
+                        ><a href="/blog/messenger-desktop-alternatives-compared"
+                          >Desktop alternatives</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Safety</p>
+                        <a href="/blog/topics/safety">Messenger safety</a
+                        ><a href="/blog/recognize-messenger-scam-messages"
+                          >Spot a scam</a
+                        ><a href="/blog/messenger-scam-clicked-or-sent-data"
+                          >After clicking a link</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a class="mega-feature" href="/blog" data-nav-label="Blog">
+                      <img
+                        src="/assets/photos/sakura.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Messenger blog</span>
+                        <strong>Guides, comparisons and safety</strong>
+                        <span class="mega-feature-link"
+                          >Read the blog <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/blog/messenger-desktop-alternatives-compared"
+                      data-nav-label="Desktop alternatives roundup"
+                    >
+                      <img
+                        src="/assets/photos/monument-valley.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Roundup</span>
+                        <strong>Messenger desktop alternatives</strong>
+                        <span class="mega-feature-link"
+                          >Compare the alternatives
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="header-cta" href="/download">
+              <span>Download</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
           </nav>
           <div class="theme-switch" role="group" aria-label="Appearance">
             <button
@@ -133,7 +363,7 @@
                 </svg>
                 <span>Latest stable</span>
               </span>
-              <strong>v1.9.1</strong>
+              <strong>v1.9.2</strong>
               <span>Everyday release channel</span>
             </aside>
           </div>
@@ -205,8 +435,8 @@
             hidden
           >
             <p class="release-panel-intro">
-              The next planned release focuses on making it practical to keep
-              more than one Messenger account in the desktop app.
+              The next planned release brings multi-profile use together with a
+              community marketplace, interface languages, themes, and plugins.
             </p>
             <section class="release-cycle" aria-labelledby="v1-10-0-plan-title">
               <section class="release-plan" id="v1-10-0-plan">
@@ -222,8 +452,8 @@
                       </span>
                     </span>
                     <span class="release-plan-intro">
-                      Profile management built for people who use more than one
-                      Messenger account.
+                      Profile management, customization, and community
+                      extensions for everyday Messenger use.
                     </span>
                   </span>
                 </header>
@@ -243,9 +473,163 @@
                         </li>
                       </ul>
                     </section>
+                    <section>
+                      <h3>Community marketplace</h3>
+                      <ul>
+                        <li>
+                          Discover and install community-made plugins and themes
+                          from an in-app community marketplace.
+                        </li>
+                      </ul>
+                    </section>
+                    <section>
+                      <h3>Languages</h3>
+                      <ul>
+                        <li>
+                          Switch the interface language and keep it consistent
+                          across open profile windows.
+                        </li>
+                      </ul>
+                    </section>
+                    <section>
+                      <h3>Themes</h3>
+                      <ul>
+                        <li>
+                          Apply themes across all profiles with readable
+                          contrast in light and dark mode.
+                        </li>
+                      </ul>
+                    </section>
+                    <section>
+                      <h3>Plugins</h3>
+                      <ul>
+                        <li>
+                          Install, toggle, and remove plugins without shipping a
+                          new app release.
+                        </li>
+                      </ul>
+                    </section>
                   </div>
                 </div>
               </section>
+              <div
+                class="release-cycle-builds"
+                aria-label="v1.10.0 Insider builds"
+              >
+                <header class="release-cycle-heading">
+                  <p>Insider builds</p>
+                  <span>Testing the v1.10.0 release before stable.</span>
+                </header>
+                <article
+                  class="release-entry release-entry-insider"
+                  data-release-plan="v1.10.0"
+                >
+                  <header class="release-meta">
+                    <h2>v1.10.0-1</h2>
+                    <span class="release-status release-status-insider"
+                      ><svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path
+                          d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"
+                        />
+                        <path d="M8 15h8" />
+                      </svg>
+                      <span>Insider</span></span
+                    >
+                    <time datetime="2026-12-18">December 18, 2026</time>
+                  </header>
+                  <div class="release-copy">
+                    <p>
+                      The first preview of the v1.10.0 release line adds
+                      multiple profiles, a community plugin marketplace, and
+                      power saving mode, along with theme, notification, and
+                      window improvements.
+                    </p>
+                    <h3>Added</h3>
+                    <ul>
+                      <li>
+                        Multiple profiles: create, delete, and manage profiles
+                        with separate browser stores, automatic profile names
+                        and avatars, startup selection, and dedicated profile
+                        windows with Open, Focus, and duplicate-window
+                        confirmation.
+                      </li>
+                      <li>
+                        A community plugin marketplace in the app menu, with
+                        Official and Community plugins, one-click installation,
+                        enable/disable toggles, removal, and local persistence
+                        across restarts and offline use. Community plugin
+                        installation requires confirmation because plugin code
+                        runs inside the Messenger page session.
+                      </li>
+                      <li>
+                        Power saving mode: keeps a single profile window,
+                        switches profiles in place, and starts only the main
+                        profile.
+                      </li>
+                      <li>
+                        A Log out action in the app menu with a confirmation
+                        dialog; installed plugins, theme selection, and language
+                        settings are preserved.
+                      </li>
+                      <li>
+                        A Close app action in the app menu that saves window
+                        state and closes every app window.
+                      </li>
+                    </ul>
+                    <h3>Changed</h3>
+                    <ul>
+                      <li>
+                        Optional cookies are declined automatically on
+                        Facebook's cookie consent prompt during startup.
+                      </li>
+                      <li>
+                        Themes now apply globally across all profiles. Outgoing
+                        message bubbles and the selected conversation follow the
+                        active theme, with readable contrast in light mode.
+                      </li>
+                      <li>
+                        Notification preferences and interface language stay in
+                        sync across open profile windows and page reloads.
+                      </li>
+                      <li>
+                        On Windows, startup profile windows are raised and
+                        cascaded so every window stays visible; tray Show all
+                        also raises each window.
+                      </li>
+                    </ul>
+                    <h3>Fixed</h3>
+                    <ul>
+                      <li>
+                        Unread badges aggregate across all profile windows,
+                        respect muted chats, and stay in sync with notification
+                        preferences.
+                      </li>
+                      <li>
+                        Keyboard focus stays inside open modals instead of
+                        escaping to Messenger controls behind them.
+                      </li>
+                      <li>
+                        Marketplace selection and install controls are easier to
+                        distinguish.
+                      </li>
+                      <li>
+                        Idle Web Audio contexts are suspended after three
+                        seconds on macOS so the app no longer keeps the system
+                        awake.
+                      </li>
+                    </ul>
+                    <h3>Security</h3>
+                    <ul>
+                      <li>
+                        Updated runtime and build dependencies, including
+                        cross-spawn, sharp, tinypool, cookie, rustls, and the
+                        updater's zip dependency, to patched releases addressing
+                        published advisories.
+                      </li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
             </section>
           </section>
 
@@ -266,7 +650,7 @@
             </header>
             <article class="release-entry" data-release-channel="stable">
               <header class="release-meta">
-                <h2>v1.9.1</h2>
+                <h2>v1.9.2</h2>
                 <span class="release-status release-status-stable"
                   ><svg aria-hidden="true" viewBox="0 0 24 24">
                     <path
@@ -275,6 +659,58 @@
                     <path d="m8.5 12 2.2 2.2 4.8-4.8" />
                   </svg>
                   <span>Latest stable</span></span
+                >
+                <time datetime="2026-11-20">November 20, 2026</time>
+              </header>
+              <div class="release-copy">
+                <h3>Added</h3>
+                <ul>
+                  <li>An app menu section in the chat list menu.</li>
+                  <li>A Copy Image entry in the image context menu.</li>
+                  <li>An opt-in startup notification for unread messages.</li>
+                </ul>
+                <h3>Changed</h3>
+                <ul>
+                  <li>
+                    The message composer takes focus when the window is
+                    activated.
+                  </li>
+                  <li>
+                    Every reload shortcut now goes through the native remount.
+                  </li>
+                </ul>
+                <h3>Fixed</h3>
+                <ul>
+                  <li>Internal links stay inside the app on macOS.</li>
+                  <li>The injected app menu stays in the primary popover.</li>
+                  <li>
+                    Copy Address and Open in Browser no longer appear in image
+                    context menus.
+                  </li>
+                  <li>The finished-download toast opens the file.</li>
+                  <li>
+                    macOS notifications are delivered without the notification
+                    plugin.
+                  </li>
+                  <li>
+                    One failing injection no longer drops the rest of the
+                    injected UI.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="release-entry" data-release-channel="stable">
+              <header class="release-meta">
+                <h2>v1.9.1</h2>
+                <span class="release-status release-status-stable"
+                  ><svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path
+                      d="m12 2 2.4 2 3.1-.2.7 3 2.6 1.7-1.2 2.9 1.2 2.9-2.6 1.7-.7 3-3.1-.2-2.4 2-2.4-2-3.1.2-.7-3-2.6-1.7 1.2-2.9-1.2-2.9 2.6-1.7.7-3 3.1.2Z"
+                    />
+                    <path d="m8.5 12 2.2 2.2 4.8-4.8" />
+                  </svg>
+                  <span>Stable</span></span
                 >
                 <time datetime="2026-11-16">November 16, 2026</time>
               </header>
@@ -629,10 +1065,15 @@
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="/#download">Download</a>
           <a href="/changelog">Changelog</a>
+          <a href="/status">Status</a>
+          <a href="/blog">Blog</a>
           <a href="/privacy">Privacy</a>
+          <a href="/legal">Legal</a>
           <a href="https://github.com/rozsazoltan/messenger/releases"
             >Releases</a
           >
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/llms/keywords.txt">Keyword index</a>
         </nav>
         <div class="footer-meta">
           <p>

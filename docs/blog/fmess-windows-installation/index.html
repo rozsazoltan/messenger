@@ -1,0 +1,575 @@
+<!doctype html>
+<html class="system" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Choose the fMess installer for in-app updates or the portable EXE to skip installation. Both keep chats and settings in your Windows user folder."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link
+      rel="canonical"
+      href="https://messengerdesktop.vercel.app/blog/fmess-windows-installation"
+    />
+    <meta
+      property="og:title"
+      content="fMess for Windows: Portable EXE or installer?"
+    />
+    <meta
+      property="og:description"
+      content="Choose the fMess installer for in-app updates or the portable EXE to skip installation. Both keep chats and settings in your Windows user folder."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://messengerdesktop.vercel.app/blog/fmess-windows-installation"
+    />
+    <title>fMess for Windows: Portable EXE or installer?</title>
+    <link rel="icon" href="../../assets/messenger.png" type="image/png" />
+    <script src="../../boot.js"></script>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../seo-pages.css" />
+    <script src="../../app.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "fMess for Windows: Portable EXE or installer?",
+        "description": "Choose the fMess installer for in-app updates or the portable EXE to skip installation. Both keep chats and settings in your Windows user folder.",
+        "datePublished": "2026-11-19",
+        "dateModified": "2026-12-19",
+        "articleSection": "Guides",
+        "mainEntityOfPage": "https://messengerdesktop.vercel.app/blog/fmess-windows-installation",
+        "author": {
+          "@type": "Organization",
+          "name": "Messenger Next"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Messenger Next",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://messengerdesktop.vercel.app/assets/messenger.png"
+          }
+        }
+      }
+    </script>
+    <meta property="og:site_name" content="Messenger Next" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://messengerdesktop.vercel.app/assets/og/a659173d12ea4377613b.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="fMess for Windows: Portable EXE or installer?"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="fMess for Windows: Portable EXE or installer?"
+    />
+    <meta
+      name="twitter:description"
+      content="Choose the fMess installer for in-app updates or the portable EXE to skip installation. Both keep chats and settings in your Windows user folder."
+    />
+    <meta
+      name="twitter:image"
+      content="https://messengerdesktop.vercel.app/assets/og/a659173d12ea4377613b.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="fMess for Windows: Portable EXE or installer?"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Messenger Next Blog"
+      href="https://messengerdesktop.vercel.app/blog/feed.xml"
+    />
+  </head>
+  <body class="seo-page-body blog-page-body blog-article-body">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Messenger Next home">
+          <img src="../../assets/messenger.png" alt="" width="36" height="36" />
+          <span>Messenger Next</span>
+        </a>
+        <div class="header-actions">
+          <nav class="header-nav" aria-label="Site navigation">
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-explore"
+                aria-haspopup="true"
+              >
+                <span>Explore</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-explore" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger Next</p>
+                      <h2>A focused Messenger desktop.</h2>
+                      <p>
+                        Free, ad-free, and Facebook-noise-free. Start clean,
+                        then add only the extras you need from the community
+                        marketplace.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Install</p>
+                        <a href="/windows">Windows</a>
+                        <a href="/macos">macOS</a>
+                        <a href="/linux">Linux</a>
+                        <a href="/changelog">Changelog</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Learn</p>
+                        <a href="/#guide">Guide</a>
+                        <a href="/faq">FAQ</a>
+                        <a href="/privacy">Privacy</a>
+                        <a href="/developers">Developers</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Community</p>
+                        <a href="/team">Team</a>
+                        <a
+                          href="https://github.com/rozsazoltan/messenger/discussions"
+                          >Discussions</a
+                        >
+                        <a href="/blog">Blog</a>
+                        <a href="/blog/topics/safety">Messenger safety</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a
+                      class="mega-feature"
+                      href="/download"
+                      data-nav-label="Download"
+                    >
+                      <img
+                        src="/assets/photos/el-nido.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker"
+                          >Free and noise-free</span
+                        >
+                        <strong>Download Messenger Next</strong>
+                        <span class="mega-feature-link"
+                          >Get the app <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/#guide"
+                      data-nav-label="Guide"
+                    >
+                      <img
+                        src="/assets/photos/lake-braies.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Quick guide</span>
+                        <strong>Everything in one clean window</strong>
+                        <span class="mega-feature-link"
+                          >Read the guide
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-blog"
+                aria-haspopup="true"
+              >
+                <span>Blog</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-blog" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger blog</p>
+                      <h2>Using Messenger on desktop</h2>
+                      <p>
+                        Find a setup guide, compare apps or learn how to spot a
+                        scam.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Guides</p>
+                        <a href="/blog/topics/guides">All guides</a
+                        ><a href="/blog/messenger-without-facebook-feed"
+                          >Open your inbox</a
+                        ><a href="/blog/install-messenger-web-app"
+                          >Create a desktop shortcut</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Comparisons</p>
+                        <a href="/blog/topics/comparisons">All comparisons</a
+                        ><a href="/blog/messenger-desktop-alternatives-compared"
+                          >Desktop alternatives</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Safety</p>
+                        <a href="/blog/topics/safety">Messenger safety</a
+                        ><a href="/blog/recognize-messenger-scam-messages"
+                          >Spot a scam</a
+                        ><a href="/blog/messenger-scam-clicked-or-sent-data"
+                          >After clicking a link</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a class="mega-feature" href="/blog" data-nav-label="Blog">
+                      <img
+                        src="/assets/photos/sakura.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Messenger blog</span>
+                        <strong>Guides, comparisons and safety</strong>
+                        <span class="mega-feature-link"
+                          >Read the blog <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/blog/messenger-desktop-alternatives-compared"
+                      data-nav-label="Desktop alternatives roundup"
+                    >
+                      <img
+                        src="/assets/photos/monument-valley.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Roundup</span>
+                        <strong>Messenger desktop alternatives</strong>
+                        <span class="mega-feature-link"
+                          >Compare the alternatives
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="header-cta" href="/download">
+              <span>Download</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </nav>
+          <div class="theme-switch" role="group" aria-label="Appearance">
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="system"
+              aria-label="Use system appearance"
+              title="System appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </button>
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="light"
+              aria-label="Use light appearance"
+              title="Light appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+                />
+              </svg>
+            </button>
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="dark"
+              aria-label="Use dark appearance"
+              title="Dark appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M20.3 15.4A9 9 0 0 1 8.6 3.7 9 9 0 1 0 20.3 15.4Z" />
+              </svg>
+            </button>
+          </div>
+          <button
+            class="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            aria-label="Open navigation"
+            title="Open navigation"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="menu-icon-open" d="M4 6h16M4 12h16M4 18h16" />
+              <path class="menu-icon-close" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="seo-main" id="content">
+      <div class="blog-article-layout">
+        <article class="seo-article blog-article-page">
+          <header class="seo-hero blog-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              <a href="/">Messenger Next</a><span>/</span
+              ><a href="/blog">Blog</a><span>/</span
+              ><a href="/blog/topics/guides">Guides</a><span>/</span
+              ><span>fMess for Windows: Portable EXE or installer?</span>
+            </nav>
+            <p class="eyebrow">Guides</p>
+            <h1>fMess for Windows: Portable EXE or installer?</h1>
+            <p class="lead">
+              Choose the installer if you want to approve updates inside fMess.
+              Choose the portable EXE if you want to run fMess without
+              installing it and don’t mind replacing the file for each update.
+              Either way, your chats and settings stay in your Windows user
+              folder.
+            </p>
+            <p class="blog-meta">
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Published</small>
+                <time datetime="2026-11-19">November 19, 2026</time>
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Topic</small>
+                Guides
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Reading time</small>
+                2 min read
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Updated</small>
+                December 19, 2026
+              </span>
+            </p>
+          </header>
+          <section class="blog-prose">
+            <h2 id="windows-files">Which Windows file do you need?</h2>
+            <p>
+              For a personal PC, an installed copy saves you from replacing the
+              program file yourself. If you need a single executable, fMess
+              offers one for Windows 10 and 11. On a work PC, check which format
+              your IT team permits before choosing a file.
+            </p>
+            <ol>
+              <li>
+                Open the
+                <a href="https://github.com/toanbku/fmess/releases/latest"
+                  >latest fMess release</a
+                >
+                and expand Assets.
+              </li>
+              <li>
+                For a regular installation, run
+                <code>fMess-windows-setup.exe</code> and follow the prompts.
+              </li>
+              <li>
+                For portable use instead, save
+                <code>fMess-windows-portable.exe</code> in a folder you plan to
+                keep. Open it from there.
+              </li>
+            </ol>
+            <p>
+              The
+              <a href="https://github.com/toanbku/fmess#install"
+                >fMess installation notes</a
+              >
+              say its Windows builds are unsigned. If Windows shows a warning,
+              check the file against the project’s release page and follow your
+              organization’s security policy.
+            </p>
+            <h2 id="portable-data">
+              What stays on the PC after you move the EXE?
+            </h2>
+            <p>
+              Imagine opening fMess from a USB drive, then taking the drive to
+              another computer. The program travels with you. Your chats and
+              settings stay in your Windows user folder on the first PC, just as
+              they would with the installed version.
+            </p>
+            <p>
+              Removing the drive doesn’t sign you out. If you share a PC, use
+              your own Windows account and sign out of Messenger before handing
+              it back. Deleting the EXE alone won’t clear the local data.
+            </p>
+            <h2 id="updates">How to update without opening an old copy</h2>
+            <ol>
+              <li>
+                For portable fMess, use the download that opens when fMess
+                reports an update. Check that the filename says
+                <strong>portable</strong>, not <strong>setup</strong>.
+              </li>
+              <li>
+                Quit fMess from the system tray. Closing the window can leave it
+                running. Replace the old EXE in its original folder so your
+                shortcut still points to the right file.
+              </li>
+              <li>
+                Reopen fMess from that folder. If you see the update again,
+                check whether your shortcut points to a different copy in
+                Downloads.
+              </li>
+            </ol>
+            <p>
+              For an installed copy of fMess, accept the in-app update instead.
+            </p>
+            <h2 id="faq">Frequently asked questions</h2>
+            <h3>Why does portable fMess ask for WebView2?</h3>
+            <p>
+              The EXE still uses the Windows web runtime to display chats. If
+              fMess reports that it’s missing, check the Evergreen Runtime on
+              <a href="https://developer.microsoft.com/microsoft-edge/webview2"
+                >Microsoft’s WebView2 page</a
+              >
+              or ask your IT team to install it.
+            </p>
+            <h3>Can I reply from a Windows notification in fMess?</h3>
+            <p>
+              The
+              <a href="https://github.com/toanbku/fmess#features"
+                >fMess feature list</a
+              >
+              specifies macOS for banner replies. On Windows, open fMess and
+              press <kbd>Ctrl+K</kbd> to find the conversation by name.
+            </p>
+            <h3>Can I tell which copy a shortcut opens?</h3>
+            <p>
+              Right-click the shortcut, open Properties and check Target. A path
+              ending in <code>fMess-windows-portable.exe</code> points to the
+              portable download if you kept its original name.
+            </p>
+          </section>
+          <section aria-labelledby="related-guides">
+            <h2 class="blog-section-heading" id="related-guides">
+              Related guides
+            </h2>
+            <div class="blog-related">
+              <a class="blog-related-card" href="/blog/hermes-mac-chat-history">
+                <span>Mac</span>
+                <h3>Hermes for Mac: How calls and chat history work</h3>
+                <p>
+                  Restore older encrypted messages and check browser
+                  permissions.
+                </p>
+              </a>
+            </div>
+          </section>
+        </article>
+        <aside class="blog-toc" aria-label="On this page">
+          <p class="blog-toc-title">On this page</p>
+          <ul class="blog-toc-list">
+            <li>
+              <a href="#windows-files" aria-current="location"
+                >Which Windows file do you need?</a
+              >
+            </li>
+            <li>
+              <a href="#portable-data"
+                >What stays on the PC after you move the EXE?</a
+              >
+            </li>
+            <li>
+              <a href="#updates">How to update without opening an old copy</a>
+            </li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="footer-brand" href="/" aria-label="Messenger Next home">
+          <img src="../../assets/messenger.png" alt="" width="40" height="40" />
+          <span
+            ><strong>Messenger Next</strong
+            ><small>Messenger Desktop, without the noise.</small></span
+          >
+        </a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/download">Download</a>
+          <a href="/blog">Blog</a>
+          <a href="/changelog">Changelog</a>
+          <a href="/status">Status</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/legal">Legal</a>
+          <a href="https://github.com/rozsazoltan/messenger/releases"
+            >Releases</a
+          >
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/llms/keywords.txt">Keyword index</a>
+        </nav>
+        <div class="footer-meta">
+          <p>
+            Developed and maintained by the
+            <a href="/team">Messenger Next team</a>.
+          </p>
+          <p>
+            Independent from Meta. Facebook and Messenger are trademarks of Meta
+            Platforms, Inc.
+          </p>
+          <a href="https://github.com/rozsazoltan/messenger/blob/master/LICENSE"
+            >License</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

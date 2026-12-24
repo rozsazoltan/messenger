@@ -4,17 +4,14 @@ Static documentation for `Messenger Next`.
 
 ## Local preview
 
-From the Viewdock repository root, run:
+From the repository root, serve the static files with Python 3:
 
 ```sh
-pnpm run docs:messenger
+python -m http.server 4173 --bind 127.0.0.1 --directory docs
 ```
 
-Then open `http://127.0.0.1:4173`. Use a different port when needed:
-
-```sh
-pnpm run docs:messenger --port 4174
-```
+Open `http://127.0.0.1:4173/`. No build step is required. This preview
+does not apply Vercel redirects or response headers.
 
 ## Vercel
 

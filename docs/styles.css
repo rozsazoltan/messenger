@@ -284,21 +284,316 @@ html.motion-pending [data-focus-overlay] {
 }
 
 .header-nav {
+  align-items: center;
   display: flex;
-  gap: 18px;
+  gap: 4px;
 }
 
 .header-actions {
   align-items: center;
   display: flex;
-  gap: 18px;
+  gap: 12px;
 }
 
-.header-nav a {
+.mega-nav {
+  align-items: center;
+  display: flex;
+}
+
+.mega-trigger {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
   color: var(--marketing-copy);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
   font-size: 0.9rem;
   font-weight: 650;
+  gap: 5px;
+  padding: 8px 10px;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.mega-trigger:hover,
+.mega-trigger[aria-expanded="true"] {
+  background: var(--soft);
+  color: var(--marketing-ink);
+}
+
+.mega-trigger svg {
+  fill: none;
+  height: 13px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  transition: transform 180ms ease;
+  width: 13px;
+}
+
+.mega-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.mega-panel {
+  left: 50%;
+  /* Keep the hit area continuous from the triggers to the card. */
+  padding-top: 26px;
+  position: absolute;
+  top: calc(100% - 16px);
+  transform: translateX(-50%);
+  width: min(1180px, calc(100vw - 48px));
+  z-index: 30;
+}
+
+.mega-panel[hidden] {
+  display: none;
+}
+
+.mega-panel.is-leaving {
+  pointer-events: none;
+  z-index: 29;
+}
+
+.mega-panel-card {
+  -webkit-backdrop-filter: blur(24px) saturate(1.35);
+  backdrop-filter: blur(24px) saturate(1.35);
+  background: color-mix(in srgb, var(--marketing-canvas) 98%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 28px 70px rgb(8 20 40 / 18%);
+  display: grid;
+  gap: 28px;
+  grid-template-columns: minmax(0, 1fr) 276px;
+  overflow: hidden;
+  padding: 24px;
+}
+
+html.dark .mega-panel-card {
+  box-shadow:
+    0 30px 80px rgb(0 0 0 / 50%),
+    0 1px 0 rgb(255 255 255 / 6%) inset;
+}
+
+.mega-panel-main {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.mega-panel-intro {
+  display: grid;
+  gap: 6px;
+  max-width: 580px;
+}
+
+.mega-eyebrow {
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.mega-panel-intro h2 {
+  color: var(--marketing-ink);
+  font-size: clamp(1.3rem, 2vw, 1.55rem);
+  letter-spacing: 0;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.mega-panel-intro p:not(.mega-eyebrow) {
+  color: var(--marketing-copy);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.mega-link-grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mega-column {
+  align-content: start;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.mega-column-title {
+  color: var(--marketing-muted);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0 0 4px;
+  padding: 0 8px;
+  text-transform: uppercase;
+}
+
+.mega-column a {
+  align-items: center;
+  border-radius: 8px;
+  color: var(--marketing-copy);
+  display: flex;
+  font-size: 0.84rem;
+  font-weight: 620;
+  line-height: 1.35;
+  min-height: 30px;
+  padding: 4px 8px;
   text-decoration: none;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.mega-column a:hover {
+  background: var(--soft);
+  color: var(--marketing-ink);
+}
+
+.mega-column a[aria-current="page"] {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent-strong);
+}
+
+.mega-panel-visuals {
+  display: grid;
+  gap: 12px;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  min-height: 224px;
+}
+
+.mega-feature {
+  background: #111;
+  border-radius: 12px;
+  color: #fff;
+  display: block;
+  isolation: isolate;
+  min-height: 132px;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+}
+
+.mega-feature img {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  transition: transform 420ms var(--ease-out);
+  width: 100%;
+  z-index: 0;
+}
+
+.mega-feature::after {
+  background: linear-gradient(
+    180deg,
+    rgb(0 0 0 / 10%) 5%,
+    rgb(0 0 0 / 78%) 100%
+  );
+  content: "";
+  inset: 0;
+  position: absolute;
+  z-index: 1;
+}
+
+.mega-feature:hover {
+  color: #fff;
+}
+
+.mega-feature:hover img {
+  transform: scale(1.05);
+}
+
+.mega-feature-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  height: 100%;
+  justify-content: flex-end;
+  padding: 14px;
+  position: relative;
+  z-index: 2;
+}
+
+.mega-feature-kicker {
+  color: #dbeafe;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mega-feature strong {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 720;
+  line-height: 1.2;
+}
+
+.mega-feature-link {
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 680;
+  opacity: 0.92;
+}
+
+.mega-feature-link > span {
+  display: inline-block;
+  transition: transform 160ms ease;
+}
+
+.mega-feature:hover .mega-feature-link > span {
+  transform: translateX(2px);
+}
+
+.header-cta {
+  align-items: center;
+  background: var(--marketing-blue);
+  border-radius: 10px;
+  color: #fff;
+  display: inline-flex;
+  font-size: 0.86rem;
+  font-weight: 740;
+  gap: 6px;
+  margin-left: 6px;
+  padding: 8px 13px;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    transform 160ms ease;
+}
+
+.header-cta:hover {
+  background: var(--marketing-blue-deep);
+  color: #fff;
+}
+
+.header-cta:active {
+  transform: translateY(1px);
+}
+
+.header-cta svg {
+  fill: none;
+  height: 14px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  transition: transform 160ms ease;
+  width: 14px;
+}
+
+.header-cta:hover svg {
+  transform: translateX(2px);
 }
 
 .theme-switch {
@@ -2817,4 +3112,157 @@ h3 {
   color: var(--ink-soft);
   line-height: 1.65;
   margin-bottom: var(--space-5);
+}
+
+/* Guide reading flow: fewer headings and dividers, softer grouped panels */
+.sidebar {
+  border-right: 0;
+}
+
+.sidebar-note {
+  background: var(--panel-raised);
+  border-radius: 8px;
+  border-top: 0;
+  padding: 16px;
+}
+
+.guide-content > .intro {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.guide-content > section:not(.intro) {
+  border-bottom: 0;
+  padding: 56px 0 0;
+}
+
+.section-heading {
+  margin-bottom: 24px;
+}
+
+.overview-points {
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 32px;
+}
+
+.overview-points > div {
+  background: var(--panel-raised);
+  border-radius: 8px;
+  border-top: 0;
+  padding: 20px;
+}
+
+.overview-points > div + div {
+  border-left: 0;
+  border-top: 0;
+  padding-left: 20px;
+}
+
+.split-list {
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.split-list section {
+  background: var(--panel-raised);
+  border-left: 0;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.callout {
+  background: color-mix(in srgb, var(--accent) 8%, var(--panel-raised));
+  border-left: 0;
+  border-radius: 8px;
+  margin-top: 24px;
+  padding: 16px 18px;
+}
+
+.shortcut-grid {
+  border: 0;
+  border-radius: 0;
+  gap: 10px 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: visible;
+}
+
+.shortcut-grid > div {
+  background: var(--panel-raised);
+  border-radius: 8px;
+  gap: 12px 16px;
+  grid-template-columns: minmax(140px, max-content) minmax(0, 1fr);
+  min-height: 0;
+  padding: 12px 16px;
+}
+
+.shortcut-grid > div + div {
+  border-top: 0;
+}
+
+.shortcut-grid .shortcut-keys {
+  min-width: 0;
+}
+
+.faq-list {
+  border-top: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.faq-list details {
+  background: var(--panel-raised);
+  border-bottom: 0;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.faq-list details p {
+  margin-bottom: 0;
+}
+
+.download-handoff {
+  background: var(--panel-raised);
+  border-radius: 8px;
+  border-top: 0;
+  margin-top: 28px;
+  max-width: none;
+  padding: 24px;
+}
+
+.download-handoff > p:not(.eyebrow) {
+  margin-bottom: 18px;
+  max-width: 68ch;
+}
+
+@media (max-width: 680px) {
+  .guide-content > section:not(.intro) {
+    padding: 44px 0 0;
+  }
+
+  .overview-points {
+    gap: 10px;
+    grid-template-columns: 1fr;
+  }
+
+  .overview-points > div,
+  .overview-points > div + div {
+    border-top: 0;
+    padding: 18px;
+  }
+
+  .split-list,
+  .shortcut-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shortcut-grid > div {
+    gap: 8px;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px;
+  }
+
+  .download-handoff {
+    padding: 20px;
+  }
 }

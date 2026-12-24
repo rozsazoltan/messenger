@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Messenger Next Blog</title>
+    <link>https://messengerdesktop.vercel.app/blog</link>
+    <description>Learn how to use Messenger on a computer, compare desktop apps, spot fake profiles and protect personal information in chats.</description>
+    <language>en-us</language>
+    <atom:link href="https://messengerdesktop.vercel.app/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>What Happened to Messenger.com? Where to Find Your Chats</title>
+      <link>https://messengerdesktop.vercel.app/blog/what-happened-to-messenger-com</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/what-happened-to-messenger-com</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Meta retired standalone Messenger.com in April 2026. Find the right inbox for your account, replace old chat links and check for missing encrypted history.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Messenger Next vs Hermes: Which Mac chat app fits your day?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-hermes</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-hermes</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Compare Hermes and Messenger Next on Mac for side-by-side chats, searchable history and calls. See when a native client makes a difference.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>Hermes for Mac: How calls and chat history work</title>
+      <link>https://messengerdesktop.vercel.app/blog/hermes-mac-chat-history</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/hermes-mac-chat-history</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Hermes opens calls in your browser and stores messages on your Mac. To restore older encrypted chats, enter your Messenger PIN in Hermes.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-desktop-alternatives-compared</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-desktop-alternatives-compared</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Compare Chatpane, fMess, Caprine, the macOS-only Hermes, browser Messenger, and Messenger Next across platforms, licenses, and desktop features.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>How to Recognize Typical Messenger Scam Messages</title>
+      <link>https://messengerdesktop.vercel.app/blog/recognize-messenger-scam-messages</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/recognize-messenger-scam-messages</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Common Messenger scam messages, warning signs to check before clicking a link or replying, and simple verification habits that reduce the risk of losing an account or money.</description>
+      <category>Messenger safety</category>
+    </item>
+    <item>
+      <title>Caprine: How to hide names and check read receipts</title>
+      <link>https://messengerdesktop.vercel.app/blog/caprine-privacy-settings</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/caprine-privacy-settings</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Hide names and avatars in Caprine before sharing your screen, then check whether your contacts can see when you read a message or start typing.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Messenger Next vs Chatpane: Desktop replies or quiet badges?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-chatpane</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-chatpane</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Compare Messenger Next and Chatpane (formerly Carrier) for quick replies, timed notification pauses and unread badges for muted groups.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>Chatpane notifications: How to reply, pause alerts and fix silent messages</title>
+      <link>https://messengerdesktop.vercel.app/blog/chatpane-notifications</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/chatpane-notifications</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Reply from a desktop notification, pause alerts for a meeting and find out why new messages arrive silently in Chatpane (formerly Carrier).</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data</title>
+      <link>https://messengerdesktop.vercel.app/blog/what-not-to-share-in-messenger-chats</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/what-not-to-share-in-messenger-chats</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A practical list of information that should stay out of Messenger conversations, including passwords, login codes, email addresses, home addresses, and bank card details.</description>
+      <category>Messenger safety</category>
+    </item>
+    <item>
+      <title>Messenger Next vs Caprine: Which privacy controls matter?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-caprine</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-caprine</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Compare Messenger Next and Caprine for screen sharing, desktop notification privacy, read receipts and typing indicators.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>fMess for Windows: Portable EXE or installer?</title>
+      <link>https://messengerdesktop.vercel.app/blog/fmess-windows-installation</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/fmess-windows-installation</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Choose the fMess installer for in-app updates or the portable EXE to skip installation. Both keep chats and settings in your Windows user folder.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Clicked a Scam Link or Sent Data on Messenger? What to Do Next</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-scam-clicked-or-sent-data</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-scam-clicked-or-sent-data</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Practical steps after clicking a suspicious Messenger link, sharing a password or login code, sending card details, or losing money to a scam.</description>
+      <category>Messenger safety</category>
+    </item>
+    <item>
+      <title>Messenger Next vs fMess: Which fits your Windows PC?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-fmess</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-fmess</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Compare fMess and Messenger Next on Windows by installation policy, update options and everyday shortcuts. See when a portable app makes sense.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>How to Install the Messenger Web App on Windows and Mac</title>
+      <link>https://messengerdesktop.vercel.app/blog/install-messenger-web-app</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/install-messenger-web-app</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Pin Facebook Messages to the Windows taskbar with Edge or add it to the Mac Dock with Safari. Check notifications, microphone access and camera permissions.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Messenger Next vs Messenger Desktop: After the Shutdown</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-messenger-desktop</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-messenger-desktop</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Weigh Messenger Next against the retired Messenger Desktop app. Check publisher trust, desktop integration and call requirements before choosing a replacement.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-fake-profiles-friend-requests</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-fake-profiles-friend-requests</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How fake Messenger profiles work, why accepting every friend request can expose you and your friends, and simple checks before you accept or report a request.</description>
+      <category>Messenger safety</category>
+    </item>
+    <item>
+      <title>Messenger Next vs Messenger.com: What Can You Replace?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-messenger-com</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-messenger-com</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Compare the former Messenger.com inbox with Messenger Next. Find out which parts of the old experience carry over and which still depend on Facebook.</description>
+      <category>Comparisons</category>
+    </item>
+    <item>
+      <title>How to Use Messenger Without Opening the Facebook Feed</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-without-facebook-feed</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-without-facebook-feed</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Save a shortcut to your inbox, keep private threads out of your bookmarks and stop the Facebook feed from opening at startup.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Messenger Next vs Facebook Messages in a Browser</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-next-vs-facebook-messages</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-next-vs-facebook-messages</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Decide whether a browser tab is enough for Facebook Messages or a separate desktop app is worth installing for badge-only alerts and tray access.</description>
+      <category>Comparisons</category>
+    </item>
+  </channel>
+</rss>

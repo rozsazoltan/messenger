@@ -1,0 +1,81 @@
+---
+title: "Messenger Next (messengerdesktop.vercel.app)"
+url: "https://messengerdesktop.vercel.app"
+type: "site_index"
+site_index: "/llms.txt"
+keyword_index: "/llms/keywords.txt"
+content_updated: "2026-12-19"
+---
+
+# Messenger Next
+
+> Install, update, and use Messenger Next, a focused Messenger Desktop for Windows, macOS, and Linux.
+
+Messenger Next is an independent, unofficial desktop wrapper for Facebook Messenger. This file indexes the public documentation and blog pages for AI assistants, search engines, and readers.
+
+Use the [keyword index](/llms/keywords.txt) for an alphabetical topic lookup.
+
+## Start here
+
+- [Messenger Next | Messenger Desktop](/): Install, update, and use Messenger Next, a focused Messenger Desktop for Windows, macOS, and Linux.
+- [Download Messenger Next](/download): Choose a Messenger Next installer for Windows, macOS, or Linux.
+- [Messenger Next FAQ | Free, Safe, and Unofficial](/faq): Answers about Messenger Next pricing, Facebook accounts, Meta affiliation, privacy, safety, calls, and desktop support.
+- [Changelog](/changelog): Messenger Next release history, including preview builds, desktop notification controls, updates, and stability improvements.
+
+## Status
+
+- [Status and Outages](/status): Live Messenger status for Messenger Next: Messenger Next is always operational on your device, while Messenger Platform status comes from metastatus.com/messenger.
+
+## Platform guides
+
+- [Install Messenger Next on Windows](/windows): Install Messenger Next on Windows with WinGet or the direct MSI installer.
+- [Install Messenger Next on macOS](/macos): Install Messenger Next on macOS with the universal DMG or Homebrew stable channel.
+- [Install Messenger Next on Linux](/linux): Install Messenger Next on Linux with architecture-aware DEB, RPM, Arch, or AppImage packages.
+
+## Project and policies
+
+- [For Developers | Messenger Next Architecture](/developers): Technical overview of Messenger Next: Tauri 2, Rust, the system WebView, desktop integration, updates, and contribution paths.
+- [Team](/team): Meet Zoltan Rozsa, the software developer who independently designs, builds, and maintains Messenger Next.
+- [Privacy and Trust](/privacy): How Messenger Next handles account data, messages, telemetry, authentication, Meta services, and developer identity.
+
+## Legal
+
+- [Legal Documents and Policies](/legal): Messenger Next legal documents: Privacy Policy, Cookie Policy, and Trademark Policy.
+- [Privacy Policy](/legal/privacy): How Messenger Next avoids collecting personal data while wrapping Meta's Facebook Messenger service.
+- [Cookie Policy](/legal/cookie-policy): Which cookies and local storage Messenger Next uses, and which third-party services process technical requests.
+- [Trademark Policy](/legal/trademark): How Messenger Next refers to Meta's Messenger and Facebook marks in good faith and protects its own branding and content.
+
+## Blog
+
+- [Messenger Guides, Comparisons and Safety](/blog): Learn how to use Messenger on a computer, compare desktop apps, spot fake profiles and protect personal information in chats.
+- [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides): Open your inbox without the Facebook feed, set up a desktop shortcut, manage notifications and find older messages on your computer.
+- [Messenger Desktop Comparisons](/blog/topics/comparisons): Compare Messenger desktop options, including Caprine, Chatpane (Carrier), fMess, Hermes and Messenger Next.
+- [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety): Practical Messenger safety guides: spot fake profiles and friend requests, recognize common scam messages, protect your password and personal data, and know what to do if you already shared information.
+
+## Guides
+
+- [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com): Meta retired standalone Messenger.com in April 2026. Find the right inbox for your account, replace old chat links and check for missing encrypted history.
+- [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history): Hermes opens calls in your browser and stores messages on your Mac. To restore older encrypted chats, enter your Messenger PIN in Hermes.
+- [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings): Hide names and avatars in Caprine before sharing your screen, then check whether your contacts can see when you read a message or start typing.
+- [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications): Reply from a desktop notification, pause alerts for a meeting and find out why new messages arrive silently in Chatpane (formerly Carrier).
+- [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation): Choose the fMess installer for in-app updates or the portable EXE to skip installation. Both keep chats and settings in your Windows user folder.
+- [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app): Pin Facebook Messages to the Windows taskbar with Edge or add it to the Mac Dock with Safari. Check notifications, microphone access and camera permissions.
+- [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed): Save a shortcut to your inbox, keep private threads out of your bookmarks and stop the Facebook feed from opening at startup.
+
+## Comparisons
+
+- [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes): Compare Hermes and Messenger Next on Mac for side-by-side chats, searchable history and calls. See when a native client makes a difference.
+- [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared): Compare Chatpane, fMess, Caprine, the macOS-only Hermes, browser Messenger, and Messenger Next across platforms, licenses, and desktop features.
+- [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane): Compare Messenger Next and Chatpane (formerly Carrier) for quick replies, timed notification pauses and unread badges for muted groups.
+- [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine): Compare Messenger Next and Caprine for screen sharing, desktop notification privacy, read receipts and typing indicators.
+- [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess): Compare fMess and Messenger Next on Windows by installation policy, update options and everyday shortcuts. See when a portable app makes sense.
+- [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop): Weigh Messenger Next against the retired Messenger Desktop app. Check publisher trust, desktop integration and call requirements before choosing a replacement.
+- [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com): Compare the former Messenger.com inbox with Messenger Next. Find out which parts of the old experience carry over and which still depend on Facebook.
+- [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages): Decide whether a browser tab is enough for Facebook Messages or a separate desktop app is worth installing for badge-only alerts and tray access.
+
+## Messenger safety
+
+- [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages): Common Messenger scam messages, warning signs to check before clicking a link or replying, and simple verification habits that reduce the risk of losing an account or money.
+- [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats): A practical list of information that should stay out of Messenger conversations, including passwords, login codes, email addresses, home addresses, and bank card details.
+- [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data): Practical steps after clicking a suspicious Messenger link, sharing a password or login code, sending card details, or losing money to a scam.
+- [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests): How fake Messenger profiles work, why accepting every friend request can expose you and your friends, and simple checks before you accept or report a request.

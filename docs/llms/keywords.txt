@@ -1,0 +1,374 @@
+---
+title: "Messenger Next Keyword Index"
+url: "https://messengerdesktop.vercel.app/llms/keywords.txt"
+type: "keyword_index"
+site_index: "/llms.txt"
+content_updated: "2026-12-19"
+---
+
+# Messenger Next: Keyword Index
+
+> Alphabetical keyword lookup generated from the public Messenger Next documentation and blog pages. Each keyword links to pages where it appears in titles, headings, routes, or metadata.
+
+Keywords: 292 across 38 pages.
+
+## A
+
+- **account**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **address**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **addresses**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
+- **alert**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
+- **alerts**: [Messenger Next | Messenger Desktop](/), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), +1 more
+- **alternatives**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), +2 more
+- **apis**: [Cookie Policy](/legal/cookie-policy)
+- **app**: [Messenger Next | Messenger Desktop](/), [Cookie Policy](/legal/cookie-policy), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), +7 more
+- **apple**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **architecture**: [Install Messenger Next on Linux](/linux), [For Developers | Messenger Next Architecture](/developers)
+- **arrive**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **ask**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **availability**: [Install Messenger Next on Windows](/windows)
+- **available**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+
+## B
+
+- **back**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **badge**: [Messenger Next | Messenger Desktop](/)
+- **badges**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **bank**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **banners**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **basics**: [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety)
+- **blog**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), +17 more
+- **bookmark**: [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **branding**: [Trademark Policy](/legal/trademark)
+- **broken**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+- **browse**: [Messenger Guides, Comparisons and Safety](/blog)
+- **browser**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **busy**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
+
+## C
+
+- **call**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **calls**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **caprine**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), +6 more
+- **card**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **carries**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **changelog**: [Changelog](/changelog)
+- **chat**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **chatpane**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), +6 more
+- **chats**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), +7 more
+- **choices**: [Privacy Policy](/legal/privacy)
+- **clearing**: [Cookie Policy](/legal/cookie-policy)
+- **client**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **close**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **code**: [Trademark Policy](/legal/trademark), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **codes**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
+- **collect**: [Privacy Policy](/legal/privacy)
+- **community**: [Changelog](/changelog)
+- **comparisons**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine), +4 more
+- **components**: [Status and Outages](/status)
+- **computer**: [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **concerns**: [Trademark Policy](/legal/trademark)
+- **concurrent**: [Changelog](/changelog)
+- **contact**: [Privacy Policy](/legal/privacy), [Cookie Policy](/legal/cookie-policy)
+- **content**: [Trademark Policy](/legal/trademark)
+- **controls**: [Messenger Next | Messenger Desktop](/), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **conversation**: [Messenger Next | Messenger Desktop](/), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **conversations**: [Messenger Next | Messenger Desktop](/), [Privacy and Trust](/privacy)
+- **cookie**: [Legal Documents and Policies](/legal), [Cookie Policy](/legal/cookie-policy)
+- **cookies**: [Cookie Policy](/legal/cookie-policy)
+- **copy**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **create**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+
+## D
+
+- **data**: [Privacy and Trust](/privacy), [Privacy Policy](/legal/privacy), [Cookie Policy](/legal/cookie-policy), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), +3 more
+- **day**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes)
+- **dedicated**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **design**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **desktop**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Changelog](/changelog), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), +32 more
+- **developer**: [Messenger Next | Messenger Desktop](/), [Privacy and Trust](/privacy)
+- **developers**: [For Developers | Messenger Next Architecture](/developers)
+- **device**: [Privacy Policy](/legal/privacy)
+- **distribution**: [For Developers | Messenger Next Architecture](/developers)
+- **dmg**: [Install Messenger Next on macOS](/macos)
+- **dock**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **documentation**: [Privacy Policy](/legal/privacy)
+- **documents**: [Legal Documents and Policies](/legal), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **dominate**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
+- **download**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Install Messenger Next on Windows](/windows), [Install Messenger Next on macOS](/macos)
+- **downloads**: [Messenger Next | Messenger Desktop](/)
+
+## E
+
+- **email**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
+- **encrypted**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **exe**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **external**: [Cookie Policy](/legal/cookie-policy)
+
+## F
+
+- **facebook**: [Trademark Policy](/legal/trademark), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), +10 more
+- **faith**: [Trademark Policy](/legal/trademark)
+- **fake**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **faq**: [Messenger Next FAQ | Free, Safe, and Unofficial](/faq)
+- **features**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **feed**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **feedback**: [Messenger Next | Messenger Desktop](/)
+- **file**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **fit**: [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **fix**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **fmess**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), +5 more
+- **forks**: [Trademark Policy](/legal/trademark)
+- **format**: [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **free**: [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **friend**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **friends**: [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+
+## G
+
+- **good**: [Trademark Policy](/legal/trademark)
+- **groups**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
+- **guide**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **guides**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), +8 more
+
+## H
+
+- **handy**: [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **helps**: [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes)
+- **hermes**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **hide**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **hiding**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+- **history**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **home**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **homebrew**: [Install Messenger Next on macOS](/macos)
+- **hosting**: [Cookie Policy](/legal/cookie-policy)
+
+## I
+
+- **icon**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **identity**: [Privacy and Trust](/privacy), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **impersonate**: [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **inbox**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **incidents**: [Status and Outages](/status)
+- **independent**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **inherit**: [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **inside**: [Privacy Policy](/legal/privacy)
+- **install**: [Messenger Next | Messenger Desktop](/), [Install Messenger Next on Windows](/windows), [Install Messenger Next on macOS](/macos), [Install Messenger Next on Linux](/linux), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), +3 more
+- **installation**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **installer**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **installing**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **integration**: [For Developers | Messenger Next Architecture](/developers)
+- **interaction**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **investment**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+
+## K
+
+- **keep**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **keyboard**: [Messenger Next | Messenger Desktop](/)
+
+## L
+
+- **languages**: [Changelog](/changelog)
+- **legal**: [Legal Documents and Policies](/legal), [Privacy Policy](/legal/privacy), [Cookie Policy](/legal/cookie-policy), [Trademark Policy](/legal/trademark)
+- **license**: [Trademark Policy](/legal/trademark)
+- **link**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), +1 more
+- **links**: [Cookie Policy](/legal/cookie-policy)
+- **linux**: [Install Messenger Next on Linux](/linux)
+- **local**: [Privacy Policy](/legal/privacy), [Cookie Policy](/legal/cookie-policy), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes)
+- **login**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **losing**: [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+
+## M
+
+- **mac**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), +3 more
+- **macos**: [Install Messenger Next on macOS](/macos)
+- **maintains**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **manage**: [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **managing**: [Cookie Policy](/legal/cookie-policy)
+- **marketplace**: [Changelog](/changelog), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **marks**: [Trademark Policy](/legal/trademark)
+- **matter**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **matters**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **meeting**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **message**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **messages**: [Messenger Next | Messenger Desktop](/), [Privacy Policy](/legal/privacy), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), +13 more
+- **messenger**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Changelog](/changelog), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), +32 more
+- **meta**: [Privacy Policy](/legal/privacy), [Trademark Policy](/legal/trademark)
+- **missing**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+- **modified**: [Trademark Policy](/legal/trademark)
+- **money**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **move**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **msi**: [Install Messenger Next on Windows](/windows)
+- **multiple**: [Changelog](/changelog)
+
+## N
+
+- **name**: [Trademark Policy](/legal/trademark)
+- **names**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **native**: [Messenger Next | Messenger Desktop](/), [For Developers | Messenger Next Architecture](/developers), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes)
+- **next**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), [Install Messenger Next on macOS](/macos), +22 more
+- **noise**: [Messenger Next | Messenger Desktop](/), [Changelog](/changelog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), +1 more
+- **notification**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **notifications**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+
+## O
+
+- **official**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **old**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **older**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+- **opening**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), +1 more
+- **opens**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **option**: [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared)
+- **options**: [Messenger Desktop Comparisons](/blog/topics/comparisons), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **outages**: [Status and Outages](/status)
+- **overview**: [Privacy Policy](/legal/privacy)
+
+## P
+
+- **password**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **passwords**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
+- **pause**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **payment**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **permissions**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **personal**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
+- **phone**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+- **pin**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **pinned**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **platform**: [Status and Outages](/status)
+- **plugins**: [Changelog](/changelog)
+- **policies**: [Legal Documents and Policies](/legal)
+- **policy**: [Legal Documents and Policies](/legal), [Privacy Policy](/legal/privacy), [Cookie Policy](/legal/cookie-policy), [Trademark Policy](/legal/trademark)
+- **portable**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **post**: [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **prefer**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **prepare**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+- **preview**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download)
+- **priorities**: [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared)
+- **privacy**: [Messenger Next | Messenger Desktop](/), [Privacy and Trust](/privacy), [Legal Documents and Policies](/legal), [Privacy Policy](/legal/privacy), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), +4 more
+- **prize**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **profiles**: [Changelog](/changelog), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), +1 more
+- **project**: [Team](/team)
+- **protect**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **public**: [Install Messenger Next on Linux](/linux), [For Developers | Messenger Next Architecture](/developers), [Privacy and Trust](/privacy)
+- **put**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+
+## Q
+
+- **quick**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
+- **quiet**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **quoting**: [Trademark Policy](/legal/trademark)
+
+## R
+
+- **read**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **receipts**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **recognize**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **refund**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **release**: [Install Messenger Next on Linux](/linux), [For Developers | Messenger Next Architecture](/developers)
+- **replace**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **replacement**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **replies**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **reply**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine), +1 more
+- **report**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **reporting**: [Trademark Policy](/legal/trademark)
+- **request**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **requests**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **responsibilities**: [For Developers | Messenger Next Architecture](/developers)
+- **responsibility**: [Team](/team)
+- **restoration**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+- **restore**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **rights**: [Privacy Policy](/legal/privacy)
+- **romance**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **rozsa**: [Team](/team)
+- **rust**: [For Developers | Messenger Next Architecture](/developers)
+
+## S
+
+- **safe**: [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Privacy Policy](/legal/privacy)
+- **safely**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **safety**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **save**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **scam**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **scammer**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **screen**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **screenshot**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+- **scripts**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **security**: [Messenger Next | Messenger Desktop](/), [Changelog](/changelog), [Privacy Policy](/legal/privacy)
+- **semantic**: [Install Messenger Next on Linux](/linux)
+- **send**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+- **sent**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests), +1 more
+- **separate**: [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **service**: [Status and Outages](/status), [Privacy Policy](/legal/privacy)
+- **settings**: [Messenger Next | Messenger Desktop](/), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+- **setup**: [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides)
+- **share**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine), +2 more
+- **shared**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
+- **sharing**: [Trademark Policy](/legal/trademark), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+- **shell**: [For Developers | Messenger Next Architecture](/developers)
+- **shortcut**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **showing**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **shutdown**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **sign**: [Privacy and Trust](/privacy), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
+- **signing**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
+- **signs**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **silent**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **silently**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **source**: [For Developers | Messenger Next Architecture](/developers)
+- **stable**: [Messenger Next | Messenger Desktop](/), [Install Messenger Next on Linux](/linux)
+- **start**: [Messenger Desktop Comparisons](/blog/topics/comparisons), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **status**: [Status and Outages](/status)
+- **stay**: [Privacy Policy](/legal/privacy)
+- **stays**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **storage**: [Cookie Policy](/legal/cookie-policy)
+- **stored**: [Cookie Policy](/legal/cookie-policy)
+- **suffix**: [Trademark Policy](/legal/trademark)
+- **support**: [Messenger Next | Messenger Desktop](/), [Install Messenger Next on Linux](/linux), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **suspicious**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **system**: [For Developers | Messenger Next Architecture](/developers)
+
+## T
+
+- **taskbar**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **tauri**: [For Developers | Messenger Next Architecture](/developers)
+- **team**: [Team](/team)
+- **telemetry**: [Privacy and Trust](/privacy)
+- **tell**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **terms**: [Trademark Policy](/legal/trademark)
+- **test**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **text**: [Trademark Policy](/legal/trademark), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
+- **themes**: [Changelog](/changelog)
+- **time**: [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
+- **topics**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety)
+- **trademark**: [Legal Documents and Policies](/legal), [Trademark Policy](/legal/trademark)
+- **try**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **turn**: [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **typing**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
+
+## U
+
+- **universal**: [Install Messenger Next on macOS](/macos)
+- **unofficial**: [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Privacy and Trust](/privacy)
+- **update**: [For Developers | Messenger Next Architecture](/developers), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
+- **updates**: [Messenger Next | Messenger Desktop](/), [Install Messenger Next on Windows](/windows), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
+- **upgrade**: [Install Messenger Next on macOS](/macos)
+
+## V
+
+- **versions**: [Trademark Policy](/legal/trademark)
+
+## W
+
+- **warning**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
+- **web**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
+- **website**: [Privacy Policy](/legal/privacy), [Trademark Policy](/legal/trademark)
+- **webview**: [For Developers | Messenger Next Architecture](/developers)
+- **webview2**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
+- **window**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+- **windows**: [Install Messenger Next on Windows](/windows), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), +6 more
+- **winget**: [Install Messenger Next on Windows](/windows)
+- **won**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **workday**: [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
+
+## Z
+
+- **zoltan**: [Team](/team)

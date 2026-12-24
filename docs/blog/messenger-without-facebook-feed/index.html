@@ -1,0 +1,589 @@
+<!doctype html>
+<html class="system" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Save a shortcut to your inbox, keep private threads out of your bookmarks and stop the Facebook feed from opening at startup."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link
+      rel="canonical"
+      href="https://messengerdesktop.vercel.app/blog/messenger-without-facebook-feed"
+    />
+    <meta
+      property="og:title"
+      content="How to Use Messenger Without Opening the Facebook Feed"
+    />
+    <meta
+      property="og:description"
+      content="Save a shortcut to your inbox, keep private threads out of your bookmarks and stop the Facebook feed from opening at startup."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://messengerdesktop.vercel.app/blog/messenger-without-facebook-feed"
+    />
+    <title>How to Use Messenger Without Opening the Facebook Feed</title>
+    <link rel="icon" href="../../assets/messenger.png" type="image/png" />
+    <script src="../../boot.js"></script>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../seo-pages.css" />
+    <script src="../../app.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "How to Use Messenger Without Opening the Facebook Feed",
+        "description": "Save a shortcut to your inbox, keep private threads out of your bookmarks and stop the Facebook feed from opening at startup.",
+        "datePublished": "2026-10-31",
+        "dateModified": "2026-12-19",
+        "articleSection": "Guides",
+        "mainEntityOfPage": "https://messengerdesktop.vercel.app/blog/messenger-without-facebook-feed",
+        "author": {
+          "@type": "Organization",
+          "name": "Messenger Next"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Messenger Next",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://messengerdesktop.vercel.app/assets/messenger.png"
+          }
+        }
+      }
+    </script>
+    <meta property="og:site_name" content="Messenger Next" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://messengerdesktop.vercel.app/assets/og/08715e8f82ff3b20b612.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="How to Use Messenger Without Opening the Facebook Feed"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="How to Use Messenger Without Opening the Facebook Feed"
+    />
+    <meta
+      name="twitter:description"
+      content="Save a shortcut to your inbox, keep private threads out of your bookmarks and stop the Facebook feed from opening at startup."
+    />
+    <meta
+      name="twitter:image"
+      content="https://messengerdesktop.vercel.app/assets/og/08715e8f82ff3b20b612.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="How to Use Messenger Without Opening the Facebook Feed"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Messenger Next Blog"
+      href="https://messengerdesktop.vercel.app/blog/feed.xml"
+    />
+  </head>
+  <body class="seo-page-body blog-page-body blog-article-body">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Messenger Next home">
+          <img src="../../assets/messenger.png" alt="" width="36" height="36" />
+          <span>Messenger Next</span>
+        </a>
+        <div class="header-actions">
+          <nav class="header-nav" aria-label="Site navigation">
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-explore"
+                aria-haspopup="true"
+              >
+                <span>Explore</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-explore" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger Next</p>
+                      <h2>A focused Messenger desktop.</h2>
+                      <p>
+                        Free, ad-free, and Facebook-noise-free. Start clean,
+                        then add only the extras you need from the community
+                        marketplace.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Install</p>
+                        <a href="/windows">Windows</a>
+                        <a href="/macos">macOS</a>
+                        <a href="/linux">Linux</a>
+                        <a href="/changelog">Changelog</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Learn</p>
+                        <a href="/#guide">Guide</a>
+                        <a href="/faq">FAQ</a>
+                        <a href="/privacy">Privacy</a>
+                        <a href="/developers">Developers</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Community</p>
+                        <a href="/team">Team</a>
+                        <a
+                          href="https://github.com/rozsazoltan/messenger/discussions"
+                          >Discussions</a
+                        >
+                        <a href="/blog">Blog</a>
+                        <a href="/blog/topics/safety">Messenger safety</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a
+                      class="mega-feature"
+                      href="/download"
+                      data-nav-label="Download"
+                    >
+                      <img
+                        src="/assets/photos/el-nido.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker"
+                          >Free and noise-free</span
+                        >
+                        <strong>Download Messenger Next</strong>
+                        <span class="mega-feature-link"
+                          >Get the app <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/#guide"
+                      data-nav-label="Guide"
+                    >
+                      <img
+                        src="/assets/photos/lake-braies.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Quick guide</span>
+                        <strong>Everything in one clean window</strong>
+                        <span class="mega-feature-link"
+                          >Read the guide
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-blog"
+                aria-haspopup="true"
+              >
+                <span>Blog</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-blog" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger blog</p>
+                      <h2>Using Messenger on desktop</h2>
+                      <p>
+                        Find a setup guide, compare apps or learn how to spot a
+                        scam.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Guides</p>
+                        <a href="/blog/topics/guides">All guides</a
+                        ><a href="/blog/messenger-without-facebook-feed"
+                          >Open your inbox</a
+                        ><a href="/blog/install-messenger-web-app"
+                          >Create a desktop shortcut</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Comparisons</p>
+                        <a href="/blog/topics/comparisons">All comparisons</a
+                        ><a href="/blog/messenger-desktop-alternatives-compared"
+                          >Desktop alternatives</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Safety</p>
+                        <a href="/blog/topics/safety">Messenger safety</a
+                        ><a href="/blog/recognize-messenger-scam-messages"
+                          >Spot a scam</a
+                        ><a href="/blog/messenger-scam-clicked-or-sent-data"
+                          >After clicking a link</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a class="mega-feature" href="/blog" data-nav-label="Blog">
+                      <img
+                        src="/assets/photos/sakura.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Messenger blog</span>
+                        <strong>Guides, comparisons and safety</strong>
+                        <span class="mega-feature-link"
+                          >Read the blog <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/blog/messenger-desktop-alternatives-compared"
+                      data-nav-label="Desktop alternatives roundup"
+                    >
+                      <img
+                        src="/assets/photos/monument-valley.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Roundup</span>
+                        <strong>Messenger desktop alternatives</strong>
+                        <span class="mega-feature-link"
+                          >Compare the alternatives
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="header-cta" href="/download">
+              <span>Download</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </nav>
+          <div class="theme-switch" role="group" aria-label="Appearance">
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="system"
+              aria-label="Use system appearance"
+              title="System appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </button>
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="light"
+              aria-label="Use light appearance"
+              title="Light appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+                />
+              </svg>
+            </button>
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="dark"
+              aria-label="Use dark appearance"
+              title="Dark appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M20.3 15.4A9 9 0 0 1 8.6 3.7 9 9 0 1 0 20.3 15.4Z" />
+              </svg>
+            </button>
+          </div>
+          <button
+            class="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            aria-label="Open navigation"
+            title="Open navigation"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="menu-icon-open" d="M4 6h16M4 12h16M4 18h16" />
+              <path class="menu-icon-close" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="seo-main" id="content">
+      <div class="blog-article-layout">
+        <article class="seo-article blog-article-page">
+          <header class="seo-hero blog-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              <a href="/">Home</a><span>/</span><a href="/blog">Blog</a
+              ><span>/</span><a href="/blog/topics/guides">Guides</a
+              ><span>/</span><span>Skip the feed</span>
+            </nav>
+            <p class="eyebrow">Web Messenger</p>
+            <h1>How to Use Messenger Without Opening the Facebook Feed</h1>
+            <p class="lead">
+              Open
+              <a href="https://www.facebook.com/messages/"
+                >facebook.com/messages</a
+              >
+              instead of the Facebook homepage, or use a desktop app that starts
+              there. You can read and reply without scrolling past a single
+              post. Links inside a chat can still take you to the feed.
+            </p>
+            <p class="blog-meta">
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Published</small>
+                <time datetime="2026-10-31">October 31, 2026</time>
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Topic</small>
+                Guides
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Reading time</small>
+                3 min read
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Updated</small>
+                December 19, 2026
+              </span>
+            </p>
+          </header>
+          <section class="blog-prose">
+            <h2 id="choose-a-way">Choose how to open Messenger</h2>
+            <div class="blog-choice-grid">
+              <div class="blog-choice">
+                <p class="blog-choice-label">Option 1</p>
+                <h3>Use Messenger in your browser</h3>
+                <p>
+                  Bookmark the Messages inbox directly. No installation is
+                  needed, and it works in any browser where you sign in to
+                  Facebook.
+                </p>
+                <a class="blog-choice-link" href="#save-the-inbox"
+                  >See the browser steps</a
+                >
+              </div>
+              <div class="blog-choice">
+                <p class="blog-choice-label">Option 2</p>
+                <h3>Install Messenger Next</h3>
+                <p>
+                  Use a desktop app for Windows, macOS or Linux that opens your
+                  Messenger chats in their own window, without the Facebook
+                  feed.
+                </p>
+                <a class="button button-primary" href="/download"
+                  >Download Messenger Next</a
+                >
+              </div>
+            </div>
+            <h2 id="save-the-inbox">Bookmark the inbox, not a conversation</h2>
+            <p>
+              A bookmark made while you’re chatting can reopen that conversation
+              in front of whoever sees your screen. Check the saved address
+              before making it your daily shortcut.
+            </p>
+            <ol>
+              <li>
+                Sign in to Facebook in the browser profile you use for messages.
+                Open the inbox directly.
+              </li>
+              <li>
+                Bookmark the page and name it <strong>Chats</strong>. In Chrome,
+                use the star beside the address bar.
+                <a href="https://support.google.com/chrome/answer/188842?hl=en"
+                  >Google’s bookmark instructions</a
+                >
+                also cover editing a saved address.
+              </li>
+              <li>
+                Edit the bookmark URL to
+                <code>https://www.facebook.com/messages/</code>. Remove anything
+                after the final slash, even if Facebook automatically selected a
+                conversation.
+              </li>
+              <li>
+                Close the tab and test the bookmark. It should open Messages,
+                though Facebook may still select a recent chat.
+              </li>
+            </ol>
+            <h2 id="pin-the-inbox">Keep the inbox handy</h2>
+            <p>
+              Right-click the Messages tab and choose <strong>Pin</strong> or
+              <strong>Pin tab</strong> if your browser offers it. The tab stays
+              near the start of the tab strip. To undo this, right-click it
+              again and select <strong>Unpin</strong>.
+            </p>
+            <p>
+              Before sharing your screen, close any conversation you don’t want
+              others to see. Pinning a tab changes its size, not what appears
+              when you select it.
+            </p>
+            <h2 id="feed-returns">If the feed still opens</h2>
+            <p>
+              Try the bookmark in a new tab. If it works there but the feed
+              appears when you launch the browser, check your startup settings.
+              Remove the Facebook homepage from the startup list, or close the
+              feed tab before quitting if your browser restores the previous
+              session.
+            </p>
+            <p>
+              If sign-in drops you on Home, open the bookmark again after
+              signing in. Check the profile picture before sending a reply on a
+              shared computer.
+            </p>
+            <h2 id="faq">Frequently asked questions</h2>
+            <h3>Does this turn off the feed on my account?</h3>
+            <p>
+              No. The bookmark changes where you start. Home remains available
+              on other tabs and devices.
+            </p>
+            <h3>Can I open a post someone sent without losing my place?</h3>
+            <p>
+              If the link offers an option to open in a new tab, use it. Close
+              that tab when you’re done to return to the conversation.
+            </p>
+          </section>
+          <section aria-labelledby="related-guides">
+            <h2 class="blog-section-heading" id="related-guides">
+              Related guides
+            </h2>
+            <div class="blog-related">
+              <a
+                class="blog-related-card"
+                href="/blog/install-messenger-web-app"
+                ><span>Web app setup</span>
+                <h3>How to Install the Messenger Web App on Windows and Mac</h3>
+                <p>
+                  Pin the inbox to the taskbar or Dock and test alerts and
+                  calls.
+                </p></a
+              >
+              <a
+                class="blog-related-card"
+                href="/blog/what-happened-to-messenger-com"
+                ><span>Account access</span>
+                <h3>
+                  What Happened to Messenger.com? Where to Find Your Chats
+                </h3>
+                <p>
+                  Replace broken links and check for missing encrypted history.
+                </p></a
+              >
+            </div>
+          </section>
+        </article>
+        <aside class="blog-toc" aria-label="On this page">
+          <p class="blog-toc-title">On this page</p>
+          <ul class="blog-toc-list">
+            <li>
+              <a href="#choose-a-way" aria-current="location"
+                >Choose how to open Messenger</a
+              >
+            </li>
+            <li>
+              <a href="#save-the-inbox"
+                >Bookmark the inbox, not a conversation</a
+              >
+            </li>
+            <li>
+              <a href="#pin-the-inbox">Keep the inbox handy</a>
+            </li>
+            <li><a href="#feed-returns">If the feed still opens</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="footer-brand" href="/" aria-label="Messenger Next home">
+          <img src="../../assets/messenger.png" alt="" width="40" height="40" />
+          <span
+            ><strong>Messenger Next</strong
+            ><small>Messenger Desktop, without the noise.</small></span
+          >
+        </a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/download">Download</a>
+          <a href="/blog">Blog</a>
+          <a href="/changelog">Changelog</a>
+          <a href="/status">Status</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/legal">Legal</a>
+          <a href="https://github.com/rozsazoltan/messenger/releases"
+            >Releases</a
+          >
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/llms/keywords.txt">Keyword index</a>
+        </nav>
+        <div class="footer-meta">
+          <p>
+            Developed and maintained by the
+            <a href="/team">Messenger Next team</a>.
+          </p>
+          <p>
+            Independent from Meta. Facebook and Messenger are trademarks of Meta
+            Platforms, Inc.
+          </p>
+          <a href="https://github.com/rozsazoltan/messenger/blob/master/LICENSE"
+            >License</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

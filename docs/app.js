@@ -98,14 +98,29 @@ function buildMobileNavigation() {
   pagesLabel.textContent = "Pages";
   pages.append(pagesLabel, pageLinks);
 
+  const seenPageLinks = new Set();
+
   headerNavigationLinks.forEach((sourceLink) => {
-    const link = document.createElement("a");
     const url = new URL(sourceLink.href, window.location.href);
+    const linkKey =
+      url.origin === window.location.origin
+        ? `${normalizePagePath(url.pathname)}${url.search}${url.hash}`
+        : url.href;
+
+    if (seenPageLinks.has(linkKey)) {
+      return;
+    }
+
+    seenPageLinks.add(linkKey);
+
+    const link = document.createElement("a");
     link.href = sourceLink.getAttribute("href");
-    link.textContent = sourceLink.textContent.trim();
+    link.textContent =
+      sourceLink.dataset.navLabel || sourceLink.textContent.trim();
 
     if (
       url.origin === window.location.origin &&
+      !url.hash &&
       normalizePagePath(url.pathname) ===
         normalizePagePath(window.location.pathname)
     ) {
@@ -148,6 +163,313 @@ function buildMobileNavigation() {
 }
 
 const mobileNavigation = buildMobileNavigation();
+const headerNav = document.querySelector(".header-nav");
+const megaTriggers = [...document.querySelectorAll(".mega-trigger")];
+const megaNavItems = [...document.querySelectorAll(".mega-nav")];
+const megaHoverQuery = window.matchMedia(
+  "(hover: hover) and (min-width: 961px)",
+);
+let megaCloseTimer;
+let megaHoverOpenedTrigger;
+let megaTransitionTimer;
+const megaMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function getMegaPanel(trigger) {
+  const panelId = trigger.getAttribute("aria-controls");
+  return panelId ? document.getElementById(panelId) : null;
+}
+
+function hideMegaPanel(panel) {
+  panel.querySelectorAll(".mega-panel-card").forEach((card) => {
+    card.getAnimations().forEach((animation) => animation.cancel());
+  });
+  panel.classList.remove("is-leaving");
+  panel.toggleAttribute("inert", true);
+  panel.hidden = true;
+}
+
+function animateMegaPanel(panel, keyframes, options) {
+  if (megaMotionQuery.matches) {
+    return false;
+  }
+
+  const card = panel.querySelector(".mega-panel-card");
+  if (!card || typeof card.animate !== "function") {
+    return false;
+  }
+
+  card.getAnimations().forEach((animation) => animation.cancel());
+  card.animate(keyframes, options);
+  return true;
+}
+
+function closeMegaPanels() {
+  window.clearTimeout(megaCloseTimer);
+  megaHoverOpenedTrigger = undefined;
+
+  const openTrigger = megaTriggers.find(
+    (trigger) => trigger.getAttribute("aria-expanded") === "true",
+  );
+  if (!openTrigger) {
+    if (megaTransitionTimer) {
+      return;
+    }
+    megaTriggers.forEach((trigger) => {
+      const panel = getMegaPanel(trigger);
+      if (panel) {
+        hideMegaPanel(panel);
+      }
+    });
+    return;
+  }
+
+  window.clearTimeout(megaTransitionTimer);
+  megaTransitionTimer = undefined;
+  const closingPanel = getMegaPanel(openTrigger);
+
+  megaTriggers.forEach((trigger) => {
+    trigger.setAttribute("aria-expanded", "false");
+    const panel = getMegaPanel(trigger);
+    if (panel && panel !== closingPanel) {
+      hideMegaPanel(panel);
+    }
+  });
+
+  if (!closingPanel || closingPanel.hidden) {
+    return;
+  }
+
+  closingPanel.classList.add("is-leaving");
+  closingPanel.toggleAttribute("inert", true);
+  const closingAnimated = animateMegaPanel(
+    closingPanel,
+    [
+      { opacity: 1, transform: "translateY(0) scale(1)" },
+      { opacity: 0, transform: "translateY(-6px) scale(0.99)" },
+    ],
+    {
+      duration: 160,
+      easing: "cubic-bezier(0.4, 0, 1, 1)",
+      fill: "forwards",
+    },
+  );
+  if (!closingAnimated) {
+    hideMegaPanel(closingPanel);
+    return;
+  }
+
+  megaTransitionTimer = window.setTimeout(() => {
+    hideMegaPanel(closingPanel);
+    megaTransitionTimer = undefined;
+  }, 180);
+}
+
+function openMegaPanel(selectedTrigger) {
+  window.clearTimeout(megaCloseTimer);
+  window.clearTimeout(megaTransitionTimer);
+  megaTransitionTimer = undefined;
+
+  const selectedPanel = getMegaPanel(selectedTrigger);
+  if (!selectedPanel) {
+    return;
+  }
+
+  const openTrigger = megaTriggers.find(
+    (trigger) => trigger.getAttribute("aria-expanded") === "true",
+  );
+  const openPanel = openTrigger ? getMegaPanel(openTrigger) : null;
+  const switching = Boolean(
+    openTrigger &&
+    openPanel &&
+    openTrigger !== selectedTrigger &&
+    !openPanel.hidden,
+  );
+  const forward =
+    switching &&
+    megaTriggers.indexOf(selectedTrigger) > megaTriggers.indexOf(openTrigger);
+
+  megaTriggers.forEach((trigger) => {
+    const panel = getMegaPanel(trigger);
+    if (!panel) {
+      return;
+    }
+
+    panel.querySelectorAll(".mega-panel-card").forEach((card) => {
+      card.getAnimations().forEach((animation) => animation.cancel());
+    });
+    panel.classList.remove("is-leaving");
+
+    if (panel !== selectedPanel && (!switching || panel !== openPanel)) {
+      hideMegaPanel(panel);
+    }
+  });
+
+  megaTriggers.forEach((trigger) => {
+    trigger.setAttribute("aria-expanded", String(trigger === selectedTrigger));
+  });
+
+  selectedPanel.hidden = false;
+  selectedPanel.toggleAttribute("inert", false);
+
+  if (switching && openPanel) {
+    openPanel.classList.add("is-leaving");
+    openPanel.toggleAttribute("inert", true);
+    const direction = forward ? 1 : -1;
+    const leavingAnimated = animateMegaPanel(
+      openPanel,
+      [
+        { opacity: 1, transform: "translateX(0) scale(1)" },
+        {
+          opacity: 0,
+          transform: `translateX(${-direction * 36}px) scale(0.985)`,
+        },
+      ],
+      {
+        duration: 220,
+        easing: "cubic-bezier(0.4, 0, 1, 1)",
+        fill: "forwards",
+      },
+    );
+    animateMegaPanel(
+      selectedPanel,
+      [
+        {
+          opacity: 0,
+          transform: `translateX(${direction * 36}px) scale(0.985)`,
+        },
+        { opacity: 1, transform: "translateX(0) scale(1)" },
+      ],
+      {
+        duration: 280,
+        easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+      },
+    );
+
+    if (!leavingAnimated) {
+      hideMegaPanel(openPanel);
+      return;
+    }
+
+    megaTransitionTimer = window.setTimeout(() => {
+      if (selectedTrigger.getAttribute("aria-expanded") === "true") {
+        hideMegaPanel(openPanel);
+      } else {
+        openPanel.classList.remove("is-leaving");
+      }
+      megaTransitionTimer = undefined;
+    }, 300);
+    return;
+  }
+
+  if (openTrigger !== selectedTrigger) {
+    animateMegaPanel(
+      selectedPanel,
+      [
+        { opacity: 0, transform: "translateY(-8px)" },
+        { opacity: 1, transform: "translateY(0)" },
+      ],
+      { duration: 180, easing: "ease-out" },
+    );
+  }
+}
+
+function markCurrentMegaLinks() {
+  const currentPath = normalizePagePath(window.location.pathname);
+
+  document.querySelectorAll(".mega-column a").forEach((link) => {
+    const url = new URL(link.href, window.location.href);
+    if (
+      url.origin === window.location.origin &&
+      !url.hash &&
+      normalizePagePath(url.pathname) === currentPath
+    ) {
+      link.setAttribute("aria-current", "page");
+    }
+  });
+}
+
+megaTriggers.forEach((trigger) => {
+  trigger.addEventListener("click", (event) => {
+    const isOpen = trigger.getAttribute("aria-expanded") === "true";
+
+    if (isOpen) {
+      if (megaHoverOpenedTrigger === trigger && event.detail > 0) {
+        megaHoverOpenedTrigger = undefined;
+        return;
+      }
+      closeMegaPanels();
+      return;
+    }
+
+    openMegaPanel(trigger);
+  });
+});
+
+megaNavItems.forEach((item) => {
+  item.addEventListener("pointerenter", (event) => {
+    if (!megaHoverQuery.matches || event.pointerType === "touch") {
+      return;
+    }
+
+    window.clearTimeout(megaCloseTimer);
+    const trigger = item.querySelector(".mega-trigger");
+    if (trigger && trigger.getAttribute("aria-expanded") !== "true") {
+      openMegaPanel(trigger);
+      megaHoverOpenedTrigger = trigger;
+    }
+  });
+
+  item.addEventListener("pointerleave", () => {
+    if (!megaHoverQuery.matches) {
+      return;
+    }
+
+    window.clearTimeout(megaCloseTimer);
+    megaCloseTimer = window.setTimeout(() => closeMegaPanels(), 250);
+  });
+});
+
+headerNav?.addEventListener("focusout", (event) => {
+  const next = event.relatedTarget;
+  if (next instanceof Node && headerNav.contains(next)) {
+    return;
+  }
+
+  window.setTimeout(() => {
+    if (!headerNav.contains(document.activeElement)) {
+      closeMegaPanels();
+    }
+  }, 0);
+});
+
+document.addEventListener("pointerdown", (event) => {
+  if (
+    !(event.target instanceof Element) ||
+    !event.target.closest(".header-nav")
+  ) {
+    closeMegaPanels();
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") {
+    return;
+  }
+
+  const openTrigger = megaTriggers.find(
+    (trigger) => trigger.getAttribute("aria-expanded") === "true",
+  );
+  if (!openTrigger) {
+    return;
+  }
+
+  event.preventDefault();
+  closeMegaPanels();
+  openTrigger.focus();
+});
+
+megaHoverQuery.addEventListener("change", () => closeMegaPanels());
+markCurrentMegaLinks();
 
 const releaseTabs = [...document.querySelectorAll("[data-release-tab]")];
 const releasePanels = [...document.querySelectorAll("[data-release-panel]")];
@@ -239,6 +561,8 @@ mobileNavigation?.navigation.querySelectorAll("a").forEach((link) => {
 mobileNavigationQuery.addEventListener("change", ({ matches }) => {
   if (!matches) {
     setMobileNavigationOpen(false, { restoreFocus: false });
+  } else {
+    closeMegaPanels();
   }
 });
 
@@ -1350,11 +1674,22 @@ function initializeMotion() {
 motionQuery.addEventListener("change", initializeMotion);
 window.addEventListener(
   "pagehide",
-  () => {
-    motionRuntime?.revert();
+  (event) => {
+    if (!event.persisted) {
+      motionRuntime?.revert();
+    }
   },
   { once: true },
 );
+window.addEventListener("pageshow", (event) => {
+  if (!event.persisted || !motionRuntime) {
+    return;
+  }
+
+  window.requestAnimationFrame(() => {
+    window.ScrollTrigger?.refresh();
+  });
+});
 
 if (shouldStartStoryAtTop) {
   window.scrollTo({ left: 0, top: 0 });
@@ -1419,15 +1754,19 @@ async function copyText(value) {
   input.style.position = "fixed";
   input.style.opacity = "0";
   document.body.append(input);
-  input.select();
-  document.execCommand("copy");
-  input.remove();
+  try {
+    input.select();
+    if (!document.execCommand("copy")) throw new Error("Copy failed");
+  } finally {
+    input.remove();
+  }
 }
 
 document.querySelectorAll("[data-copy]").forEach((button) => {
-  button.addEventListener("click", async () => {
-    const originalLabel = button.textContent;
+  const originalLabel = button.textContent;
+  let resetTimer;
 
+  button.addEventListener("click", async () => {
     try {
       await copyText(button.dataset.copy);
       button.textContent = "Copied";
@@ -1435,8 +1774,75 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
       button.textContent = "Copy failed";
     }
 
-    window.setTimeout(() => {
+    window.clearTimeout(resetTimer);
+    resetTimer = window.setTimeout(() => {
       button.textContent = originalLabel;
     }, 1800);
   });
 });
+
+const blogToc = document.querySelector(".blog-toc");
+
+if (blogToc) {
+  const tocLinks = [...blogToc.querySelectorAll('a[href^="#"]')];
+  const tocSections = tocLinks
+    .map((link) =>
+      document.getElementById(decodeURIComponent(link.hash.slice(1))),
+    )
+    .filter(Boolean);
+  let tocTicking = false;
+
+  const setActiveTocLink = (activeId) => {
+    tocLinks.forEach((link) => {
+      if (link.hash === `#${activeId}`) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  };
+
+  const updateActiveTocLink = () => {
+    tocTicking = false;
+    if (!tocSections.length) {
+      return;
+    }
+
+    const headerOffset =
+      document.querySelector(".site-header")?.getBoundingClientRect().height ??
+      0;
+    const threshold = Math.max(120, headerOffset + 48);
+    let current = tocSections[0];
+
+    for (const section of tocSections) {
+      if (section.getBoundingClientRect().top <= threshold) {
+        current = section;
+      } else {
+        break;
+      }
+    }
+
+    const atBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 4;
+
+    if (atBottom) {
+      current = tocSections[tocSections.length - 1];
+    }
+
+    setActiveTocLink(current.id);
+  };
+
+  const requestTocUpdate = () => {
+    if (tocTicking) {
+      return;
+    }
+    tocTicking = true;
+    window.requestAnimationFrame(updateActiveTocLink);
+  };
+
+  window.addEventListener("scroll", requestTocUpdate, { passive: true });
+  window.addEventListener("resize", requestTocUpdate);
+  window.addEventListener("load", requestTocUpdate, { once: true });
+  requestTocUpdate();
+}

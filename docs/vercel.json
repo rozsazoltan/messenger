@@ -33,6 +33,126 @@
     {
       "source": "/linux",
       "destination": "/linux/index"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/index"
+    },
+    {
+      "source": "/blog/topics/guides",
+      "destination": "/blog/topics/guides/index"
+    },
+    {
+      "source": "/blog/messenger-without-facebook-feed",
+      "destination": "/blog/messenger-without-facebook-feed/index"
+    },
+    {
+      "source": "/blog/what-happened-to-messenger-com",
+      "destination": "/blog/what-happened-to-messenger-com/index"
+    },
+    {
+      "source": "/blog/install-messenger-web-app",
+      "destination": "/blog/install-messenger-web-app/index"
+    },
+    {
+      "source": "/blog/caprine-privacy-settings",
+      "destination": "/blog/caprine-privacy-settings/index"
+    },
+    {
+      "source": "/blog/chatpane-notifications",
+      "destination": "/blog/chatpane-notifications/index"
+    },
+    {
+      "source": "/blog/hermes-mac-chat-history",
+      "destination": "/blog/hermes-mac-chat-history/index"
+    },
+    {
+      "source": "/blog/fmess-windows-installation",
+      "destination": "/blog/fmess-windows-installation/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-facebook-messages",
+      "destination": "/blog/messenger-next-vs-facebook-messages/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-messenger-com",
+      "destination": "/blog/messenger-next-vs-messenger-com/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-messenger-desktop",
+      "destination": "/blog/messenger-next-vs-messenger-desktop/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-chatpane",
+      "destination": "/blog/messenger-next-vs-chatpane/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-hermes",
+      "destination": "/blog/messenger-next-vs-hermes/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-fmess",
+      "destination": "/blog/messenger-next-vs-fmess/index"
+    },
+    {
+      "source": "/blog/messenger-next-vs-caprine",
+      "destination": "/blog/messenger-next-vs-caprine/index"
+    },
+    {
+      "source": "/blog/messenger-desktop-alternatives-compared",
+      "destination": "/blog/messenger-desktop-alternatives-compared/index"
+    },
+    {
+      "source": "/blog/topics/comparisons",
+      "destination": "/blog/topics/comparisons/index"
+    },
+    {
+      "source": "/blog/topics/safety",
+      "destination": "/blog/topics/safety/index"
+    },
+    {
+      "source": "/blog/messenger-fake-profiles-friend-requests",
+      "destination": "/blog/messenger-fake-profiles-friend-requests/index"
+    },
+    {
+      "source": "/blog/what-not-to-share-in-messenger-chats",
+      "destination": "/blog/what-not-to-share-in-messenger-chats/index"
+    },
+    {
+      "source": "/blog/recognize-messenger-scam-messages",
+      "destination": "/blog/recognize-messenger-scam-messages/index"
+    },
+    {
+      "source": "/blog/messenger-scam-clicked-or-sent-data",
+      "destination": "/blog/messenger-scam-clicked-or-sent-data/index"
+    },
+    {
+      "source": "/legal",
+      "destination": "/legal/index"
+    },
+    {
+      "source": "/legal/privacy",
+      "destination": "/legal/privacy/index"
+    },
+    {
+      "source": "/legal/cookie-policy",
+      "destination": "/legal/cookie-policy/index"
+    },
+    {
+      "source": "/legal/trademark",
+      "destination": "/legal/trademark/index"
+    },
+    {
+      "source": "/status",
+      "destination": "/status/index"
+    },
+    {
+      "source": "/metastatus-data/orgs.json",
+      "destination": "https://metastatus.com/data/orgs.json"
+    },
+    {
+      "source": "/metastatus-data/outages/messenger.json",
+      "destination": "https://metastatus.com/data/outages/messenger.json"
     }
   ],
   "headers": [

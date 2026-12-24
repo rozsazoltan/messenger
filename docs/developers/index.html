@@ -28,6 +28,48 @@
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../seo-pages.css" />
     <script src="../app.js" defer></script>
+    <meta property="og:site_name" content="Messenger Next" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://messengerdesktop.vercel.app/assets/og/f37498d567831c633b30.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="For Developers | Messenger Next Architecture"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Messenger Next for Developers" />
+    <meta
+      name="twitter:description"
+      content="Technical overview of Messenger Next: Tauri 2, Rust, the system WebView, desktop integration, updates, and contribution paths."
+    />
+    <meta
+      name="twitter:image"
+      content="https://messengerdesktop.vercel.app/assets/og/f37498d567831c633b30.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="For Developers | Messenger Next Architecture"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "For Developers | Messenger Next Architecture",
+        "description": "Technical overview of Messenger Next: Tauri 2, Rust, the system WebView, desktop integration, updates, and contribution paths.",
+        "url": "https://messengerdesktop.vercel.app/developers",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Messenger Next",
+          "url": "https://messengerdesktop.vercel.app/"
+        }
+      }
+    </script>
   </head>
   <body class="seo-page-body">
     <a class="skip-link" href="#content">Skip to content</a>
@@ -39,16 +81,210 @@
         </a>
         <div class="header-actions">
           <nav class="header-nav" aria-label="Site navigation">
-            <a href="/download">Download</a>
-            <a href="/#guide">Guide</a>
-            <a href="/changelog">Changelog</a>
-            <a href="/faq">FAQ</a>
-            <a href="/privacy">Privacy</a>
-            <a href="/developers">Developers</a>
-            <a href="/team">Team</a>
-            <a href="https://github.com/rozsazoltan/messenger/discussions"
-              >Community</a
-            >
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-explore"
+                aria-haspopup="true"
+              >
+                <span>Explore</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-explore" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger Next</p>
+                      <h2>A focused Messenger desktop.</h2>
+                      <p>
+                        Free, ad-free, and Facebook-noise-free. Start clean,
+                        then add only the extras you need from the community
+                        marketplace.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Install</p>
+                        <a href="/windows">Windows</a>
+                        <a href="/macos">macOS</a>
+                        <a href="/linux">Linux</a>
+                        <a href="/changelog">Changelog</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Learn</p>
+                        <a href="/#guide">Guide</a>
+                        <a href="/faq">FAQ</a>
+                        <a href="/privacy">Privacy</a>
+                        <a href="/developers">Developers</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Community</p>
+                        <a href="/team">Team</a>
+                        <a
+                          href="https://github.com/rozsazoltan/messenger/discussions"
+                          >Discussions</a
+                        >
+                        <a href="/blog">Blog</a>
+                        <a href="/blog/topics/safety">Messenger safety</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a
+                      class="mega-feature"
+                      href="/download"
+                      data-nav-label="Download"
+                    >
+                      <img
+                        src="/assets/photos/el-nido.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker"
+                          >Free and noise-free</span
+                        >
+                        <strong>Download Messenger Next</strong>
+                        <span class="mega-feature-link"
+                          >Get the app <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/#guide"
+                      data-nav-label="Guide"
+                    >
+                      <img
+                        src="/assets/photos/lake-braies.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Quick guide</span>
+                        <strong>Everything in one clean window</strong>
+                        <span class="mega-feature-link"
+                          >Read the guide
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-blog"
+                aria-haspopup="true"
+              >
+                <span>Blog</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-blog" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger blog</p>
+                      <h2>Using Messenger on desktop</h2>
+                      <p>
+                        Find a setup guide, compare apps or learn how to spot a
+                        scam.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Guides</p>
+                        <a href="/blog/topics/guides">All guides</a
+                        ><a href="/blog/messenger-without-facebook-feed"
+                          >Open your inbox</a
+                        ><a href="/blog/install-messenger-web-app"
+                          >Create a desktop shortcut</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Comparisons</p>
+                        <a href="/blog/topics/comparisons">All comparisons</a
+                        ><a href="/blog/messenger-desktop-alternatives-compared"
+                          >Desktop alternatives</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Safety</p>
+                        <a href="/blog/topics/safety">Messenger safety</a
+                        ><a href="/blog/recognize-messenger-scam-messages"
+                          >Spot a scam</a
+                        ><a href="/blog/messenger-scam-clicked-or-sent-data"
+                          >After clicking a link</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a class="mega-feature" href="/blog" data-nav-label="Blog">
+                      <img
+                        src="/assets/photos/sakura.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Messenger blog</span>
+                        <strong>Guides, comparisons and safety</strong>
+                        <span class="mega-feature-link"
+                          >Read the blog <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/blog/messenger-desktop-alternatives-compared"
+                      data-nav-label="Desktop alternatives roundup"
+                    >
+                      <img
+                        src="/assets/photos/monument-valley.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Roundup</span>
+                        <strong>Messenger desktop alternatives</strong>
+                        <span class="mega-feature-link"
+                          >Compare the alternatives
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="header-cta" href="/download">
+              <span>Download</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
           </nav>
           <div class="theme-switch" role="group" aria-label="Appearance">
             <button
@@ -254,10 +490,15 @@
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="/#download">Download</a>
           <a href="/changelog">Changelog</a>
+          <a href="/status">Status</a>
+          <a href="/blog">Blog</a>
           <a href="/privacy">Privacy</a>
+          <a href="/legal">Legal</a>
           <a href="https://github.com/rozsazoltan/messenger/releases"
             >Releases</a
           >
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/llms/keywords.txt">Keyword index</a>
         </nav>
         <div class="footer-meta">
           <p>

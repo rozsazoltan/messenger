@@ -1,0 +1,683 @@
+<!doctype html>
+<html class="system" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="How fake Messenger profiles work, why accepting every friend request can expose you and your friends, and simple checks before you accept or report a request."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link
+      rel="canonical"
+      href="https://messengerdesktop.vercel.app/blog/messenger-fake-profiles-friend-requests"
+    />
+    <meta
+      property="og:title"
+      content="Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone | Messenger Next"
+    />
+    <meta
+      property="og:description"
+      content="How fake Messenger profiles work, why accepting every friend request can expose you and your friends, and simple checks before you accept or report a request."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://messengerdesktop.vercel.app/blog/messenger-fake-profiles-friend-requests"
+    />
+    <title>
+      Fake Messenger Profiles and Friend Requests: Why You Should Not Accept
+      Everyone | Messenger Next
+    </title>
+    <link rel="icon" href="../../assets/messenger.png" type="image/png" />
+    <script src="../../boot.js"></script>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../seo-pages.css" />
+    <script src="../../app.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Fake Messenger profiles and friend requests: why you should not accept everyone",
+        "description": "How fake Messenger profiles work, why accepting every friend request can expose you and your friends, and simple checks before you accept or report a request.",
+        "datePublished": "2026-11-05",
+        "dateModified": "2026-11-26",
+        "articleSection": "Messenger safety",
+        "mainEntityOfPage": "https://messengerdesktop.vercel.app/blog/messenger-fake-profiles-friend-requests",
+        "author": {
+          "@type": "Organization",
+          "name": "Messenger Next"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Messenger Next",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://messengerdesktop.vercel.app/assets/messenger.png"
+          }
+        }
+      }
+    </script>
+    <meta property="og:site_name" content="Messenger Next" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://messengerdesktop.vercel.app/assets/og/77dee52e4caba488f3c2.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone | Messenger Next"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone | Messenger Next"
+    />
+    <meta
+      name="twitter:description"
+      content="How fake Messenger profiles work, why accepting every friend request can expose you and your friends, and simple checks before you accept or report a request."
+    />
+    <meta
+      name="twitter:image"
+      content="https://messengerdesktop.vercel.app/assets/og/77dee52e4caba488f3c2.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone | Messenger Next"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Messenger Next Blog"
+      href="https://messengerdesktop.vercel.app/blog/feed.xml"
+    />
+  </head>
+  <body class="seo-page-body blog-page-body blog-article-body">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Messenger Next home">
+          <img src="../../assets/messenger.png" alt="" width="36" height="36" />
+          <span>Messenger Next</span>
+        </a>
+        <div class="header-actions">
+          <nav class="header-nav" aria-label="Site navigation">
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-explore"
+                aria-haspopup="true"
+              >
+                <span>Explore</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-explore" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger Next</p>
+                      <h2>A focused Messenger desktop.</h2>
+                      <p>
+                        Free, ad-free, and Facebook-noise-free. Start clean,
+                        then add only the extras you need from the community
+                        marketplace.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Install</p>
+                        <a href="/windows">Windows</a>
+                        <a href="/macos">macOS</a>
+                        <a href="/linux">Linux</a>
+                        <a href="/changelog">Changelog</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Learn</p>
+                        <a href="/#guide">Guide</a>
+                        <a href="/faq">FAQ</a>
+                        <a href="/privacy">Privacy</a>
+                        <a href="/developers">Developers</a>
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Community</p>
+                        <a href="/team">Team</a>
+                        <a
+                          href="https://github.com/rozsazoltan/messenger/discussions"
+                          >Discussions</a
+                        >
+                        <a href="/blog">Blog</a>
+                        <a href="/blog/topics/safety">Messenger safety</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a
+                      class="mega-feature"
+                      href="/download"
+                      data-nav-label="Download"
+                    >
+                      <img
+                        src="/assets/photos/el-nido.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker"
+                          >Free and noise-free</span
+                        >
+                        <strong>Download Messenger Next</strong>
+                        <span class="mega-feature-link"
+                          >Get the app <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/#guide"
+                      data-nav-label="Guide"
+                    >
+                      <img
+                        src="/assets/photos/lake-braies.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Quick guide</span>
+                        <strong>Everything in one clean window</strong>
+                        <span class="mega-feature-link"
+                          >Read the guide
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mega-nav">
+              <button
+                class="mega-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mega-panel-blog"
+                aria-haspopup="true"
+              >
+                <span>Blog</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="mega-panel" id="mega-panel-blog" hidden>
+                <div class="mega-panel-card">
+                  <div class="mega-panel-main">
+                    <div class="mega-panel-intro">
+                      <p class="mega-eyebrow">Messenger blog</p>
+                      <h2>Using Messenger on desktop</h2>
+                      <p>
+                        Find a setup guide, compare apps or learn how to spot a
+                        scam.
+                      </p>
+                    </div>
+                    <div class="mega-link-grid">
+                      <div class="mega-column">
+                        <p class="mega-column-title">Guides</p>
+                        <a href="/blog/topics/guides">All guides</a
+                        ><a href="/blog/messenger-without-facebook-feed"
+                          >Open your inbox</a
+                        ><a href="/blog/install-messenger-web-app"
+                          >Create a desktop shortcut</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Comparisons</p>
+                        <a href="/blog/topics/comparisons">All comparisons</a
+                        ><a href="/blog/messenger-desktop-alternatives-compared"
+                          >Desktop alternatives</a
+                        >
+                      </div>
+                      <div class="mega-column">
+                        <p class="mega-column-title">Safety</p>
+                        <a href="/blog/topics/safety">Messenger safety</a
+                        ><a href="/blog/recognize-messenger-scam-messages"
+                          >Spot a scam</a
+                        ><a href="/blog/messenger-scam-clicked-or-sent-data"
+                          >After clicking a link</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mega-panel-visuals">
+                    <a class="mega-feature" href="/blog" data-nav-label="Blog">
+                      <img
+                        src="/assets/photos/sakura.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Messenger blog</span>
+                        <strong>Guides, comparisons and safety</strong>
+                        <span class="mega-feature-link"
+                          >Read the blog <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                    <a
+                      class="mega-feature"
+                      href="/blog/messenger-desktop-alternatives-compared"
+                      data-nav-label="Desktop alternatives roundup"
+                    >
+                      <img
+                        src="/assets/photos/monument-valley.webp"
+                        alt=""
+                        width="900"
+                        height="506"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="mega-feature-content">
+                        <span class="mega-feature-kicker">Roundup</span>
+                        <strong>Messenger desktop alternatives</strong>
+                        <span class="mega-feature-link"
+                          >Compare the alternatives
+                          <span aria-hidden="true">→</span></span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="header-cta" href="/download">
+              <span>Download</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </nav>
+          <div class="theme-switch" role="group" aria-label="Appearance">
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="system"
+              aria-label="Use system appearance"
+              title="System appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </button>
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="light"
+              aria-label="Use light appearance"
+              title="Light appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+                />
+              </svg>
+            </button>
+            <button
+              class="theme-option"
+              type="button"
+              data-theme="dark"
+              aria-label="Use dark appearance"
+              title="Dark appearance"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M20.3 15.4A9 9 0 0 1 8.6 3.7 9 9 0 1 0 20.3 15.4Z" />
+              </svg>
+            </button>
+          </div>
+          <button
+            class="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            aria-label="Open navigation"
+            title="Open navigation"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="menu-icon-open" d="M4 6h16M4 12h16M4 18h16" />
+              <path class="menu-icon-close" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="seo-main" id="content">
+      <div class="blog-article-layout">
+        <article class="seo-article blog-article-page">
+          <header class="seo-hero blog-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              <a href="/">Messenger Next</a><span>/</span
+              ><a href="/blog">Blog</a><span>/</span
+              ><a href="/blog/topics/safety">Messenger safety</a><span>/</span
+              ><span>Fake Messenger profiles and friend requests</span>
+            </nav>
+            <p class="eyebrow">Fake profiles</p>
+            <h1>
+              Fake Messenger profiles and friend requests: why you should not
+              accept everyone
+            </h1>
+            <p class="lead">
+              A friend request is not just a notification. Accepting one can
+              open a direct line to your chats, photos, and friends list. Fake
+              profiles are built to look familiar enough to get that access, so
+              a quick pause before accepting is one of the simplest protections
+              on Messenger.
+            </p>
+            <p class="blog-meta">
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Published</small>
+                <time datetime="2026-11-05">November 5, 2026</time>
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Topic</small>
+                Messenger safety
+              </span>
+              <span class="blog-meta-item">
+                <small class="blog-meta-label">Reading time</small>
+                4 min read
+              </span>
+            </p>
+          </header>
+
+          <section class="blog-prose">
+            <h2 id="why-fake-profiles-exist-on-messenger">
+              Why fake profiles exist on Messenger
+            </h2>
+            <p>
+              A fake profile is an account that uses a name, photo, or story
+              that does not belong to the person running it. Scammers create
+              these accounts for a few common reasons: sending phishing links,
+              asking for money or gift cards, running romance or investment
+              scams, or trying to reach the friends of someone they impersonate.
+            </p>
+            <p>
+              Some fake accounts are automated and send hundreds of requests at
+              once. Others are run by a person who steals photos from social
+              media and builds a believable profile over several days. A profile
+              can look complete and still be dishonest, so the request itself
+              deserves a second look.
+            </p>
+
+            <h2 id="why-accepting-everyone-can-expose-you-and-your-friends">
+              Why accepting everyone can expose you and your friends
+            </h2>
+            <p>
+              Accepting a request lets the account see what your privacy
+              settings allow friends to see, send you messages without landing
+              in message requests, and appear in your friends list. That last
+              point matters: people often trust a stranger because they see a
+              mutual friend, even if that mutual connection accepted the fake
+              account without checking.
+            </p>
+            <p>
+              If your account is later used to message your friends, a familiar
+              face on the profile makes the request seem safer than it is. You
+              do not have to treat every stranger as a criminal, but you should
+              not treat an unknown account as a friend just because Messenger
+              suggests it.
+            </p>
+
+            <h2 id="how-to-check-a-friend-request-before-accepting">
+              How to check a friend request before accepting
+            </h2>
+            <ul>
+              <li>
+                Look at the context. Did you meet this person recently, work
+                with them, or expect a request? A request from an unknown name
+                with no shared activity is a reason to pause.
+              </li>
+              <li>
+                Check mutual friends and how you know them. A mutual friend only
+                helps if you can confirm that the account is really connected to
+                that person, not just another account with a copied name.
+              </li>
+              <li>
+                Open the profile and look at its history. Check when it was
+                created, how much public activity it has, and whether photos or
+                posts appeared all at once. A brand-new profile with a long
+                story can still be fake, but an empty profile is a warning sign.
+              </li>
+              <li>
+                Check for duplicates. If a friend appears to send a second
+                request, compare the profile with the existing one. A duplicated
+                name and photo often means the original account is being
+                impersonated.
+              </li>
+              <li>
+                Verify through another channel. If someone you know says they
+                made a new account, call them or message their known number or
+                existing profile before accepting.
+              </li>
+            </ul>
+
+            <h2 id="fake-profiles-that-impersonate-someone-you-know">
+              Fake profiles that impersonate someone you know
+            </h2>
+            <p>
+              One of the most effective tricks is to copy a real person's name,
+              photo, and a few posts, then send requests to that person's
+              friends. The fake account may open with a friendly message and
+              later ask for a loan, a verification code, or help with a bill. It
+              may also claim that the person lost access to their old account.
+            </p>
+            <p>
+              Do not continue the conversation on the new account until you have
+              checked with the real person through a phone number or another app
+              you already use. If the old account is still active, report the
+              duplicate profile instead of accepting the request. When you
+              already accepted a suspicious profile, remove it from your friends
+              list and report it; blocking prevents further messages.
+            </p>
+
+            <h2 id="what-to-do-after-you-accept-a-suspicious-request">
+              What to do after you accept a suspicious request
+            </h2>
+            <p>
+              Stop interacting if anything feels wrong. Do not click links or
+              send photos, documents, or account codes. Report the profile to
+              Facebook using the report option on the profile or conversation,
+              block it, and tell anyone who might think the account is real. If
+              you shared personal details, review those details with the other
+              guide in this topic,
+              <a href="/blog/what-not-to-share-in-messenger-chats"
+                >what never to share in Messenger chats</a
+              >.
+            </p>
+            <p>
+              If the account has already convinced you to send money or account
+              information, move quickly rather than hiding the mistake. The
+              guide on
+              <a href="/blog/messenger-scam-clicked-or-sent-data"
+                >what to do after clicking a scam link or sending data</a
+              >
+              covers steps for changing passwords, contacting your bank, and
+              reporting the incident.
+            </p>
+
+            <h2 id="bottom-line">Bottom line</h2>
+            <p>
+              You do not need to accept every friend request to be polite. Check
+              the context, look for duplicates and copied details, and verify
+              through a channel you already trust. A few seconds of caution keep
+              fake profiles from reaching your conversations and your friends.
+            </p>
+          </section>
+          <p class="blog-note">
+            Safety information: this guide offers general Messenger safety
+            advice and is not a substitute for official Meta support or action
+            by your bank or local authorities. Messenger Next is our app; it is
+            an independent, unofficial desktop wrapper for Meta's Messenger
+            service and cannot recover accounts, reverse payments, or access
+            Meta account data. Report scams in Messenger, contact your bank
+            through its official channel, and report serious fraud to local
+            authorities.
+          </p>
+          <section aria-labelledby="related-guides">
+            <h2 class="blog-section-heading" id="related-guides">
+              Related safety guides
+            </h2>
+            <div class="blog-related">
+              <a
+                class="blog-related-card"
+                href="/blog/recognize-messenger-scam-messages"
+              >
+                <span>Scam awareness</span>
+                <h3>How to recognize typical Messenger scam messages</h3>
+                <p>
+                  Urgent account warnings, prize messages, fake support
+                  accounts, sudden requests for money, and login-code requests
+                  are common scam patterns. Learn what to check before you
+                  click, reply, or pay.
+                </p>
+              </a>
+              <a
+                class="blog-related-card"
+                href="/blog/what-not-to-share-in-messenger-chats"
+              >
+                <span>Personal safety</span>
+                <h3>What never to share in Messenger chats</h3>
+                <p>
+                  Passwords, login codes, home addresses, bank card details, and
+                  identity documents should not be sent in chat. Learn what
+                  legitimate messages look like and what to do if you already
+                  shared something.
+                </p>
+              </a>
+              <a
+                class="blog-related-card"
+                href="/blog/messenger-scam-clicked-or-sent-data"
+              >
+                <span>Recovery steps</span>
+                <h3>
+                  Clicked a scam link or sent data on Messenger? What to do next
+                </h3>
+                <p>
+                  If you clicked a scam link or shared information in Messenger,
+                  act quickly: stop contact, secure your account and bank,
+                  collect evidence, and report the account. Here is a clear
+                  order of steps.
+                </p>
+              </a>
+            </div>
+          </section>
+          <aside class="blog-install-cta" aria-labelledby="install-cta-title">
+            <div>
+              <p class="eyebrow">Messenger Next</p>
+              <h2 id="install-cta-title">
+                Free, ad-free, and Facebook-noise-free.
+              </h2>
+              <p>
+                Install Messenger Next for a focused Messenger desktop on
+                Windows, macOS, and Linux. It is free, ad-free, and
+                Facebook-noise-free. The app starts clean, without bundled
+                language packs, themes, plugins, or automations forced into the
+                default experience; add them from the community marketplace only
+                if you need them. Without those extras, you get the standard
+                facebook.com/messages feeling without Facebook noise, plus the
+                old messenger.com and Messenger Desktop experience today.
+              </p>
+            </div>
+            <a class="button button-primary" href="/download"
+              >Download Messenger Next</a
+            >
+          </aside>
+        </article>
+        <aside class="blog-toc" aria-label="On this page">
+          <p class="blog-toc-title">On this page</p>
+          <ul class="blog-toc-list">
+            <li>
+              <a
+                href="#why-fake-profiles-exist-on-messenger"
+                aria-current="location"
+                >Why fake profiles exist on Messenger</a
+              >
+            </li>
+            <li>
+              <a href="#why-accepting-everyone-can-expose-you-and-your-friends"
+                >Why accepting everyone can expose you and your friends</a
+              >
+            </li>
+            <li>
+              <a href="#how-to-check-a-friend-request-before-accepting"
+                >How to check a friend request before accepting</a
+              >
+            </li>
+            <li>
+              <a href="#fake-profiles-that-impersonate-someone-you-know"
+                >Fake profiles that impersonate someone you know</a
+              >
+            </li>
+            <li>
+              <a href="#what-to-do-after-you-accept-a-suspicious-request"
+                >What to do after you accept a suspicious request</a
+              >
+            </li>
+            <li><a href="#bottom-line">Bottom line</a></li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="footer-brand" href="/" aria-label="Messenger Next home">
+          <img src="../../assets/messenger.png" alt="" width="40" height="40" />
+          <span
+            ><strong>Messenger Next</strong
+            ><small>Messenger Desktop, without the noise.</small></span
+          >
+        </a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/download">Download</a>
+          <a href="/blog">Blog</a>
+          <a href="/changelog">Changelog</a>
+          <a href="/status">Status</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/legal">Legal</a>
+          <a href="https://github.com/rozsazoltan/messenger/releases"
+            >Releases</a
+          >
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/llms/keywords.txt">Keyword index</a>
+        </nav>
+        <div class="footer-meta">
+          <p>
+            Developed and maintained by the
+            <a href="/team">Messenger Next team</a>.
+          </p>
+          <p>
+            Independent from Meta. Facebook and Messenger are trademarks of Meta
+            Platforms, Inc.
+          </p>
+          <a href="https://github.com/rozsazoltan/messenger/blob/master/LICENSE"
+            >License</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

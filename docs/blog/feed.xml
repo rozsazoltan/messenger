@@ -6,7 +6,15 @@
     <description>Learn how to use Messenger on a computer, compare desktop apps, spot fake profiles and protect personal information in chats.</description>
     <language>en-us</language>
     <atom:link href="https://messengerdesktop.vercel.app/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to Recover Your Facebook, Instagram or Meta Account</title>
+      <link>https://messengerdesktop.vercel.app/blog/recover-facebook-instagram-meta-account</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/recover-facebook-instagram-meta-account</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Choose the official recovery link for a hacked account, a forgotten password or a lost phone. Find the Instagram contact form for EU users.</description>
+      <category>Messenger safety</category>
+    </item>
     <item>
       <title>Why Does Messenger Keep Asking for a PIN?</title>
       <link>https://messengerdesktop.vercel.app/blog/messenger-pin</link>

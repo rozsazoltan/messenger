@@ -1741,6 +1741,435 @@ window.addEventListener(
   { once: true },
 );
 window.addEventListener("pageshow", scrollToHashTarget);
+const searchHost = document.querySelector(".header-actions");
+if (searchHost) {
+  const searchTrigger = document.createElement("button");
+  searchTrigger.className = "docs-search-trigger";
+  searchTrigger.type = "button";
+  searchTrigger.setAttribute("aria-label", "Search this site");
+  searchTrigger.innerHTML =
+    '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.4 15.4 4.2 4.2"></path></svg><span>Search</span>';
+  const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+  const shortcut = document.createElement("kbd");
+  shortcut.textContent = isMac ? "⌘K" : "Ctrl K";
+  searchTrigger.append(shortcut);
+  const searchDialog = document.createElement("section");
+  searchDialog.className = "docs-search";
+  searchDialog.hidden = true;
+  searchDialog.innerHTML = `
+    <button class="docs-search-backdrop" type="button" tabindex="-1" aria-label="Close search"></button>
+    <div class="docs-search-panel" role="dialog" aria-modal="true" aria-labelledby="docs-search-title">
+      <div class="docs-search-heading">
+        <h2 class="docs-search-title" id="docs-search-title">Search Messenger Next</h2>
+        <button class="docs-search-close" type="button" aria-label="Close search">×</button>
+      </div>
+      <label class="docs-search-input-wrap">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.4 15.4 4.2 4.2"></path></svg>
+        <input class="docs-search-input" type="search" autocomplete="off" placeholder="Search pages and guides…" aria-label="Search pages and guides" aria-controls="docs-search-results">
+        <kbd>ESC</kbd>
+      </label>
+      <p class="docs-search-status" aria-live="polite"></p>
+      <div class="docs-search-results" id="docs-search-results" role="region" aria-label="Search results"></div>
+      <div class="docs-search-suggestions" aria-label="Suggested searches">
+        <span>Try</span>
+        <button type="button">install</button>
+        <button type="button">keyboard shortcuts</button>
+        <button type="button">privacy</button>
+      </div>
+    </div>`;
+  const searchInput = searchDialog.querySelector(".docs-search-input");
+  const searchResults = searchDialog.querySelector(".docs-search-results");
+  const searchStatus = searchDialog.querySelector(".docs-search-status");
+  let searchEntries;
+  let searchIndexPromise;
+  let selectedSearchResult = -1;
+  let previousSearchFocus;
+  const getSearchIndex = () => {
+    if (!searchIndexPromise) {
+      searchIndexPromise = fetch("/search-index.json")
+        .then((response) => {
+          if (!response.ok) throw new Error("Search index unavailable");
+          return response.json();
+        })
+        .then((entries) => {
+          if (
+            !Array.isArray(entries) ||
+            entries.some(
+              (entry) =>
+                !entry ||
+                typeof entry.url !== "string" ||
+                typeof entry.title !== "string" ||
+                typeof entry.section !== "string" ||
+                typeof entry.text !== "string" ||
+                !entry.url.startsWith("/") ||
+                entry.url.startsWith("//"),
+            )
+          ) {
+            throw new Error("Invalid search index");
+          }
+          searchEntries = entries.filter((entry) => {
+            try {
+              return (
+                new URL(entry.url, window.location.origin).origin ===
+                window.location.origin
+              );
+            } catch {
+              return false;
+            }
+          });
+        })
+        .catch((error) => {
+          searchIndexPromise = undefined;
+          throw error;
+        });
+    }
+    return searchIndexPromise;
+  };
+  const closeSearch = () => {
+    searchDialog.hidden = true;
+    document.body.classList.remove("docs-search-open");
+    previousSearchFocus?.focus();
+  };
+  const searchPanel = searchDialog.querySelector(".docs-search-panel");
+  const resumeKey = "docs-search-resume";
+  const followSearchResult = () => {
+    try {
+      const expanded = [
+        ...searchResults.querySelectorAll(".docs-search-sections"),
+      ]
+        .filter((group) => !group.hidden)
+        .map((group) => group.id);
+      sessionStorage.setItem(
+        resumeKey,
+        JSON.stringify({
+          query: searchInput.value,
+          expanded,
+          scrollTop: searchPanel.scrollTop,
+          time: Date.now(),
+        }),
+      );
+    } catch {
+      // Storage may be disabled; navigation must still work.
+    }
+    closeSearch();
+  };
+  const takeSearchState = () => {
+    try {
+      const saved = sessionStorage.getItem(resumeKey);
+      sessionStorage.removeItem(resumeKey);
+      const state = JSON.parse(saved);
+      if (typeof state?.query === "string" && Date.now() - state.time < 300000)
+        return state;
+    } catch {
+      // Start a fresh search if this tab's state is unavailable.
+    }
+  };
+  const loadSearch = (state) => {
+    searchStatus.textContent = "Loading search…";
+    getSearchIndex()
+      .then(() => {
+        if (searchDialog.hidden) return;
+        renderSearchResults(searchInput.value);
+        if (state && state.query === searchInput.value) {
+          for (const button of searchResults.querySelectorAll(
+            ".docs-search-expand",
+          )) {
+            if (
+              Array.isArray(state.expanded) &&
+              state.expanded.includes(button.getAttribute("aria-controls"))
+            )
+              button.click();
+          }
+          searchPanel.scrollTop = state.scrollTop || 0;
+        }
+      })
+      .catch(() => {
+        if (searchDialog.hidden) return;
+        searchStatus.textContent =
+          "Search is unavailable. Check your connection and try again.";
+        const retry = document.createElement("button");
+        retry.className = "docs-search-retry";
+        retry.type = "button";
+        retry.textContent = "Try again";
+        retry.addEventListener("click", () => loadSearch(state));
+        searchResults.replaceChildren(retry);
+      });
+  };
+  const openSearch = () => {
+    if (!searchDialog.hidden) {
+      searchInput.focus();
+      return;
+    }
+    previousSearchFocus = document.activeElement;
+    searchDialog.hidden = false;
+    document.body.classList.add("docs-search-open");
+    const state = takeSearchState();
+    searchInput.value = state?.query ?? "";
+    searchResults.replaceChildren();
+    selectedSearchResult = -1;
+    searchInput.focus();
+    loadSearch(state);
+  };
+  const renderSearchResults = (query) => {
+    if (!searchEntries) return;
+    const terms = query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+    selectedSearchResult = -1;
+    searchResults.replaceChildren();
+    delete searchResults.dataset.bestMatchUrl;
+    if (!terms.length) {
+      searchStatus.textContent = "Search all pages and guides.";
+      return;
+    }
+    const matches = searchEntries
+      .map((entry) => {
+        const title = entry.title.toLocaleLowerCase();
+        const section = entry.section.toLocaleLowerCase();
+        const text = entry.text.toLocaleLowerCase();
+        const score = terms.reduce((total, term) => {
+          if (!`${title} ${section} ${text}`.includes(term)) return -Infinity;
+          return (
+            total +
+            (title.includes(term) ? 8 : 0) +
+            (section.includes(term) ? 4 : 0) +
+            (text.includes(term) ? 1 : 0)
+          );
+        }, 0);
+        const titleOnly =
+          entry.section &&
+          !terms.some((term) => section.includes(term) || text.includes(term));
+        return { entry, score: titleOnly ? 0 : score };
+      })
+      .filter(({ score }) => Number.isFinite(score) && score > 0)
+      .sort(
+        (a, b) =>
+          b.score - a.score || a.entry.title.localeCompare(b.entry.title),
+      );
+    const pages = new Map();
+    for (const { entry } of matches) {
+      const page = entry.url.split("#", 1)[0];
+      const best = pages.get(page);
+      if (best) best.matches.push(entry);
+      else pages.set(page, { entry, matches: [entry] });
+    }
+    const categories = ["Best match", "Highly relevant", "Related"];
+    const ranked = [...pages.values()]
+      .map((page) => {
+        const title = page.entry.title.toLocaleLowerCase();
+        const titleMatch = terms.every((term) => title.includes(term));
+        const category = titleMatch ? 0 : page.matches.length > 1 ? 1 : 2;
+        return { ...page, category };
+      })
+      .sort((a, b) => a.category - b.category)
+      .slice(0, 8);
+    searchStatus.textContent = ranked.length
+      ? `${ranked.length} ${ranked.length === 1 ? "page" : "pages"}`
+      : "No results. Try a different search.";
+    const appendHighlightedText = (element, text) => {
+      const escapedTerms = [...new Set(terms)].map((term) =>
+        term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+      );
+      if (!escapedTerms.length) {
+        element.textContent = text;
+        return;
+      }
+      const expression = new RegExp(`(${escapedTerms.join("|")})`, "gi");
+      let offset = 0;
+      for (const match of text.matchAll(expression)) {
+        element.append(
+          document.createTextNode(text.slice(offset, match.index)),
+        );
+        const mark = document.createElement("mark");
+        mark.textContent = match[0];
+        element.append(mark);
+        offset = match.index + match[0].length;
+      }
+      element.append(document.createTextNode(text.slice(offset)));
+    };
+    const makeSnippet = (text) => {
+      if (!text) return "";
+      const lower = text.toLocaleLowerCase();
+      const firstMatch = terms
+        .map((term) => lower.indexOf(term))
+        .filter((position) => position >= 0)
+        .sort((a, b) => a - b)[0];
+      const start = Math.max(0, (firstMatch ?? 0) - 48);
+      const end = Math.min(text.length, start + 150);
+      return `${start ? "…" : ""}${text.slice(start, end)}${end < text.length ? "…" : ""}`;
+    };
+    ranked.forEach(({ entry, matches: pageMatches, category }, index) => {
+      if (category !== ranked[index - 1]?.category) {
+        const label = document.createElement("h3");
+        label.className = "docs-search-category";
+        label.textContent = categories[category];
+        searchResults.append(label);
+      }
+      if (index === 0) {
+        const bestUrl = new URL(entry.url, window.location.origin);
+        searchResults.dataset.bestMatchUrl = `${bestUrl.pathname}${bestUrl.search}${bestUrl.hash}`;
+      }
+      const page = document.createElement("div");
+      page.className = "docs-search-page";
+      const heading = document.createElement("div");
+      heading.className = "docs-search-page-heading";
+      const link = document.createElement("a");
+      link.className = "docs-search-result";
+      const title = document.createElement("strong");
+      appendHighlightedText(title, entry.title);
+      link.append(title);
+      const expand = document.createElement("button");
+      expand.className = "docs-search-expand";
+      expand.type = "button";
+      expand.setAttribute("aria-expanded", "false");
+      expand.setAttribute("aria-controls", `docs-search-sections-${index}`);
+      expand.textContent = `${pageMatches.length} ${pageMatches.length === 1 ? "match" : "matches"} ▾`;
+      const sections = document.createElement("div");
+      sections.className = "docs-search-sections";
+      sections.id = `docs-search-sections-${index}`;
+      sections.hidden = true;
+      heading.append(link);
+      page.append(heading);
+      pageMatches.slice(0, 5).forEach((match, position) => {
+        const sectionLink = position === 0 ? link : document.createElement("a");
+        if (position !== 0) sectionLink.className = "docs-search-section";
+        const matchUrl = new URL(match.url, window.location.origin);
+        sectionLink.href = `${matchUrl.pathname}${matchUrl.search}${matchUrl.hash}`;
+        if (match.section || !match.text) {
+          const sectionTitle = document.createElement("strong");
+          appendHighlightedText(sectionTitle, match.section || "Overview");
+          sectionLink.append(sectionTitle);
+        }
+        const snippet = makeSnippet(match.text);
+        if (snippet) {
+          const context = document.createElement("span");
+          appendHighlightedText(context, snippet);
+          sectionLink.append(context);
+        }
+        if (position !== 0) sections.append(sectionLink);
+      });
+      searchResults.append(page);
+      if (pageMatches.length === 1) return;
+      expand.addEventListener("click", () => {
+        const expanded = expand.getAttribute("aria-expanded") === "true";
+        expand.setAttribute("aria-expanded", String(!expanded));
+        sections.hidden = expanded;
+        expand.textContent = `${pageMatches.length} ${pageMatches.length === 1 ? "match" : "matches"} ${expanded ? "▾" : "▴"}`;
+      });
+      heading.append(expand);
+      page.append(sections);
+    });
+  };
+  searchTrigger.addEventListener("click", openSearch);
+  searchDialog
+    .querySelector(".docs-search-backdrop")
+    .addEventListener("click", closeSearch);
+  searchDialog
+    .querySelector(".docs-search-close")
+    .addEventListener("click", closeSearch);
+  searchInput.addEventListener("input", () => {
+    if (searchEntries) renderSearchResults(searchInput.value);
+  });
+  searchInput.addEventListener("dblclick", () => {
+    searchInput.value = "";
+    renderSearchResults("");
+  });
+  searchDialog
+    .querySelectorAll(".docs-search-suggestions button")
+    .forEach((button) => {
+      button.addEventListener("click", () => {
+        searchInput.value = button.textContent;
+        renderSearchResults(searchInput.value);
+        searchInput.focus();
+      });
+    });
+  searchResults.addEventListener("click", (event) => {
+    if (event.target.closest("a")) followSearchResult();
+  });
+  document.addEventListener("keydown", (event) => {
+    const isTyping =
+      event.target instanceof HTMLElement &&
+      (event.target.matches("input, textarea, select") ||
+        event.target.isContentEditable);
+    if (
+      !searchDialog.hidden &&
+      (event.key === "Escape" || event.key === "Esc")
+    ) {
+      event.preventDefault();
+      closeSearch();
+      return;
+    }
+    if (!searchDialog.hidden && event.key === "Tab") {
+      const focusable = [
+        ...searchDialog.querySelectorAll(
+          'button:not([tabindex="-1"]), input, a[href]',
+        ),
+      ].filter((element) => !element.disabled && element.offsetParent);
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last?.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first?.focus();
+      }
+      return;
+    }
+    if (
+      !searchDialog.hidden &&
+      (event.key === "ArrowDown" || event.key === "ArrowUp") &&
+      (event.target === searchInput ||
+        event.target.matches?.(".docs-search-result, .docs-search-section"))
+    ) {
+      const results = [
+        ...searchResults.querySelectorAll(
+          ".docs-search-result, .docs-search-section",
+        ),
+      ].filter((link) => !link.closest("[hidden]"));
+      if (!results.length) return;
+      event.preventDefault();
+      const direction = event.key === "ArrowDown" ? 1 : -1;
+      const currentIndex = results.indexOf(document.activeElement);
+      selectedSearchResult =
+        currentIndex >= 0
+          ? (currentIndex + direction + results.length) % results.length
+          : direction > 0
+            ? 0
+            : results.length - 1;
+      results[selectedSearchResult].focus();
+      return;
+    }
+    if (
+      !searchDialog.hidden &&
+      event.key === "Enter" &&
+      event.target === searchInput
+    ) {
+      if (searchResults.dataset.bestMatchUrl) {
+        event.preventDefault();
+        followSearchResult();
+        window.location.assign(searchResults.dataset.bestMatchUrl);
+      }
+      return;
+    }
+    if (
+      !isTyping &&
+      !event.altKey &&
+      !event.ctrlKey &&
+      !event.metaKey &&
+      event.key === "/"
+    ) {
+      event.preventDefault();
+      openSearch();
+    } else if (
+      (event.ctrlKey || event.metaKey) &&
+      event.key.toLowerCase() === "k"
+    ) {
+      event.preventDefault();
+      openSearch();
+    }
+  });
+  searchHost.prepend(searchTrigger);
+  document.body.append(searchDialog);
+}
 
 async function copyText(value) {
   if (navigator.clipboard?.writeText) {

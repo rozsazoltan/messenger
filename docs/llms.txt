@@ -4,7 +4,7 @@ url: "https://messengerdesktop.vercel.app"
 type: "site_index"
 site_index: "/llms.txt"
 keyword_index: "/llms/keywords.txt"
-content_updated: "2026-12-29"
+content_updated: "2026-12-30"
 ---
 
 # Messenger Next
@@ -78,6 +78,7 @@ Use the [keyword index](/llms/keywords.txt) for an alphabetical topic lookup.
 
 ## Messenger safety
 
+- [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account): Choose the official recovery link for a hacked account, a forgotten password or a lost phone. Find the Instagram contact form for EU users.
 - [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages): Common Messenger scam messages, warning signs to check before clicking a link or replying, and simple verification habits that reduce the risk of losing an account or money.
 - [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats): A practical list of information that should stay out of Messenger conversations, including passwords, login codes, email addresses, home addresses, and bank card details.
 - [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data): Practical steps after clicking a suspicious Messenger link, sharing a password or login code, sending card details, or losing money to a scam.

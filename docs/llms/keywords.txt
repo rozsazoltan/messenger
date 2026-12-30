@@ -3,19 +3,19 @@ title: "Messenger Next Keyword Index"
 url: "https://messengerdesktop.vercel.app/llms/keywords.txt"
 type: "keyword_index"
 site_index: "/llms.txt"
-content_updated: "2026-12-29"
+content_updated: "2026-12-30"
 ---
 
 # Messenger Next: Keyword Index
 
 > Alphabetical keyword lookup generated from the public Messenger Next documentation and blog pages. Each keyword links to pages where it appears in titles, headings, routes, or metadata.
 
-Keywords: 307 across 41 pages.
+Keywords: 313 across 42 pages.
 
 ## A
 
-- **account**: [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
-- **accounts**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop)
+- **account**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), +1 more
+- **accounts**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop)
 - **address**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
 - **addresses**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
 - **alert**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
@@ -33,13 +33,13 @@ Keywords: 307 across 41 pages.
 
 ## B
 
-- **back**: [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
+- **back**: [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
 - **badge**: [Messenger Next | Messenger Desktop](/)
 - **badges**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
 - **bank**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
 - **banners**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
 - **basics**: [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety)
-- **blog**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), +20 more
+- **blog**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), +21 more
 - **bookmark**: [How to Use Messenger Without Opening the Facebook Feed](/blog/messenger-without-facebook-feed)
 - **branding**: [Trademark Policy](/legal/trademark)
 - **broken**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
@@ -51,19 +51,20 @@ Keywords: 307 across 41 pages.
 
 - **call**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
 - **calls**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
+- **cannot**: [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
 - **caprine**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), +6 more
 - **card**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
 - **carries**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
 - **changelog**: [Changelog](/changelog)
 - **chat**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
 - **chatpane**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes), [Chatpane vs fMess vs Caprine: Messenger Desktop Alternatives Compared](/blog/messenger-desktop-alternatives-compared), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), +6 more
-- **chats**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop), +10 more
+- **chats**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), +11 more
 - **choices**: [Privacy Policy](/legal/privacy)
 - **clearing**: [Cookie Policy](/legal/cookie-policy)
 - **client**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
 - **close**: [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
 - **code**: [Trademark Policy](/legal/trademark), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
-- **codes**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
+- **codes**: [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats)
 - **collect**: [Privacy Policy](/legal/privacy)
 - **comment**: [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook)
 - **community**: [Changelog](/changelog)
@@ -88,7 +89,7 @@ Keywords: 307 across 41 pages.
 - **day**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Next vs Hermes: Which Mac chat app fits your day?](/blog/messenger-next-vs-hermes)
 - **dedicated**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
 - **design**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
-- **desktop**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Changelog](/changelog), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), +35 more
+- **desktop**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Changelog](/changelog), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), +36 more
 - **developer**: [Messenger Next | Messenger Desktop](/), [Privacy and Trust](/privacy)
 - **developers**: [For Developers | Messenger Next Architecture](/developers)
 - **device**: [Privacy Policy](/legal/privacy)
@@ -112,7 +113,7 @@ Keywords: 307 across 41 pages.
 
 ## F
 
-- **facebook**: [Trademark Policy](/legal/trademark), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), +13 more
+- **facebook**: [Trademark Policy](/legal/trademark), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), +14 more
 - **faith**: [Trademark Policy](/legal/trademark)
 - **fake**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
 - **faq**: [Messenger Next FAQ | Free, Safe, and Unofficial](/faq)
@@ -135,7 +136,7 @@ Keywords: 307 across 41 pages.
 - **good**: [Trademark Policy](/legal/trademark)
 - **groups**: [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane)
 - **guide**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
-- **guides**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop), +11 more
+- **guides**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), +12 more
 
 ## H
 
@@ -160,6 +161,7 @@ Keywords: 307 across 41 pages.
 - **independent**: [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
 - **inherit**: [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
 - **inside**: [Privacy Policy](/legal/privacy)
+- **instagram**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
 - **install**: [Messenger Next | Messenger Desktop](/), [Install Messenger Next on Windows](/windows), [Install Messenger Next on macOS](/macos), [Install Messenger Next on Linux](/linux), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), +3 more
 - **installation**: [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
 - **installer**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation)
@@ -199,9 +201,9 @@ Keywords: 307 across 41 pages.
 - **matters**: [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com)
 - **meeting**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
 - **message**: [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Messenger Next vs Chatpane: Desktop replies or quiet badges?](/blog/messenger-next-vs-chatpane), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
-- **messages**: [Messenger Next | Messenger Desktop](/), [Privacy Policy](/legal/privacy), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), +14 more
-- **messenger**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Changelog](/changelog), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), +35 more
-- **meta**: [Privacy Policy](/legal/privacy), [Trademark Policy](/legal/trademark)
+- **messages**: [Messenger Next | Messenger Desktop](/), [Privacy Policy](/legal/privacy), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), +15 more
+- **messenger**: [Messenger Next | Messenger Desktop](/), [Download Messenger Next](/download), [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Changelog](/changelog), [Status and Outages](/status), [Install Messenger Next on Windows](/windows), +36 more
+- **meta**: [Privacy Policy](/legal/privacy), [Trademark Policy](/legal/trademark), [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
 - **missing**: [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com)
 - **modified**: [Trademark Policy](/legal/trademark)
 - **money**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
@@ -271,7 +273,9 @@ Keywords: 307 across 41 pages.
 
 - **read**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
 - **receipts**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
-- **recognize**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **receive**: [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
+- **recognize**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), +1 more
+- **recover**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
 - **refund**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
 - **release**: [Install Messenger Next on Linux](/linux), [For Developers | Messenger Next Architecture](/developers)
 - **replace**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Desktop Comparisons](/blog/topics/comparisons), [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop), [Messenger Next vs Messenger.com: What Can You Replace?](/blog/messenger-next-vs-messenger-com), [Messenger Next vs Facebook Messages in a Browser](/blog/messenger-next-vs-facebook-messages)
@@ -296,9 +300,9 @@ Keywords: 307 across 41 pages.
 
 - **safe**: [Messenger Next FAQ | Free, Safe, and Unofficial](/faq), [Privacy Policy](/legal/privacy)
 - **safely**: [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages)
-- **safety**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **safety**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), +1 more
 - **save**: [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history)
-- **scam**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), [Fake Messenger Profiles and Friend Requests: Why You Should Not Accept Everyone](/blog/messenger-fake-profiles-friend-requests)
+- **scam**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data), +1 more
 - **scammer**: [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
 - **screen**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
 - **screenshot**: [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
@@ -312,7 +316,7 @@ Keywords: 307 across 41 pages.
 - **service**: [Status and Outages](/status), [Privacy Policy](/legal/privacy)
 - **settings**: [Messenger Next | Messenger Desktop](/), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
 - **setup**: [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides)
-- **share**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), +3 more
+- **share**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety), [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account), [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook), [How to Recognize Typical Messenger Scam Messages](/blog/recognize-messenger-scam-messages), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings), +4 more
 - **shared**: [What Never to Share in Messenger Chats: Passwords, Codes, Addresses, and Card Data](/blog/what-not-to-share-in-messenger-chats), [Clicked a Scam Link or Sent Data on Messenger? What to Do Next](/blog/messenger-scam-clicked-or-sent-data)
 - **sharing**: [Trademark Policy](/legal/trademark), [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings)
 - **shell**: [For Developers | Messenger Next Architecture](/developers)
@@ -351,6 +355,7 @@ Keywords: 307 across 41 pages.
 - **test**: [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications), [How to Install the Messenger Web App on Windows and Mac](/blog/install-messenger-web-app)
 - **text**: [Trademark Policy](/legal/trademark), [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history), [Chatpane notifications: How to reply, pause alerts and fix silent messages](/blog/chatpane-notifications)
 - **themes**: [Changelog](/changelog)
+- **threads**: [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
 - **time**: [Messenger Next vs Caprine: Which privacy controls matter?](/blog/messenger-next-vs-caprine)
 - **tomorrow**: [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop)
 - **topics**: [Messenger Guides, Comparisons and Safety](/blog), [Messenger Guides: Setup, Notifications and Chat History](/blog/topics/guides), [Messenger Desktop Comparisons](/blog/topics/comparisons), [Messenger Safety Guides: Fake Profiles, Scam Messages, and What Not to Share](/blog/topics/safety)
@@ -366,6 +371,7 @@ Keywords: 307 across 41 pages.
 - **update**: [For Developers | Messenger Next Architecture](/developers), [fMess for Windows: Portable EXE or installer?](/blog/fmess-windows-installation), [Messenger Next vs Messenger Desktop: After the Shutdown](/blog/messenger-next-vs-messenger-desktop)
 - **updates**: [Messenger Next | Messenger Desktop](/), [Install Messenger Next on Windows](/windows), [Messenger Next vs fMess: Which fits your Windows PC?](/blog/messenger-next-vs-fmess)
 - **upgrade**: [Install Messenger Next on macOS](/macos)
+- **users**: [How to Recover Your Facebook, Instagram or Meta Account](/blog/recover-facebook-instagram-meta-account)
 
 ## V
 

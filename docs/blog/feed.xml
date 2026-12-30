@@ -6,7 +6,31 @@
     <description>Learn how to use Messenger on a computer, compare desktop apps, spot fake profiles and protect personal information in chats.</description>
     <language>en-us</language>
     <atom:link href="https://messengerdesktop.vercel.app/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Why Does Messenger Keep Asking for a PIN?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-pin</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-pin</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Learn when Messenger needs a six-digit PIN, why the prompt can return on desktop and how to look for recovery options without erasing stored chats.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Messenger vs. Facebook: What’s the Difference?</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-vs-facebook</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-vs-facebook</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Find out who can see a Messenger reply, where Facebook comments appear and how to open your inbox on a computer without scrolling through the feed.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>How to Use Multiple Messenger Accounts on Desktop</title>
+      <link>https://messengerdesktop.vercel.app/blog/multiple-messenger-accounts-desktop</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/multiple-messenger-accounts-desktop</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Keep two Messenger accounts signed in, open their inboxes side by side or switch in one window. Set which profiles open when Messenger Next starts.</description>
+      <category>Guides</category>
+    </item>
     <item>
       <title>What Happened to Messenger.com? Where to Find Your Chats</title>
       <link>https://messengerdesktop.vercel.app/blog/what-happened-to-messenger-com</link>

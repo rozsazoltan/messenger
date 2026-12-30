@@ -71,6 +71,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://messengerdesktop.vercel.app/blog/messenger-pin</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://messengerdesktop.vercel.app/blog/messenger-vs-facebook</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://messengerdesktop.vercel.app/blog/multiple-messenger-accounts-desktop</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://messengerdesktop.vercel.app/blog/what-happened-to-messenger-com</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>

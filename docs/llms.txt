@@ -4,7 +4,7 @@ url: "https://messengerdesktop.vercel.app"
 type: "site_index"
 site_index: "/llms.txt"
 keyword_index: "/llms/keywords.txt"
-content_updated: "2026-12-19"
+content_updated: "2026-12-29"
 ---
 
 # Messenger Next
@@ -54,6 +54,9 @@ Use the [keyword index](/llms/keywords.txt) for an alphabetical topic lookup.
 
 ## Guides
 
+- [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin): Learn when Messenger needs a six-digit PIN, why the prompt can return on desktop and how to look for recovery options without erasing stored chats.
+- [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook): Find out who can see a Messenger reply, where Facebook comments appear and how to open your inbox on a computer without scrolling through the feed.
+- [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop): Keep two Messenger accounts signed in, open their inboxes side by side or switch in one window. Set which profiles open when Messenger Next starts.
 - [What Happened to Messenger.com? Where to Find Your Chats](/blog/what-happened-to-messenger-com): Meta retired standalone Messenger.com in April 2026. Find the right inbox for your account, replace old chat links and check for missing encrypted history.
 - [Hermes for Mac: How calls and chat history work](/blog/hermes-mac-chat-history): Hermes opens calls in your browser and stores messages on your Mac. To restore older encrypted chats, enter your Messenger PIN in Hermes.
 - [Caprine: How to hide names and check read receipts](/blog/caprine-privacy-settings): Hide names and avatars in Caprine before sharing your screen, then check whether your contacts can see when you read a message or start typing.

@@ -6,7 +6,23 @@
     <description>Learn how to use Messenger on a computer, compare desktop apps, spot fake profiles and protect personal information in chats.</description>
     <language>en-us</language>
     <atom:link href="https://messengerdesktop.vercel.app/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Messenger Desktop Keyboard Shortcuts: The Complete List</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-desktop-keyboard-shortcuts</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-desktop-keyboard-shortcuts</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Learn Messenger keyboard shortcuts for Windows, macOS and Linux: switch conversations, search chats, focus the composer, open downloads, zoom and reload.</description>
+      <category>Guides</category>
+    </item>
+    <item>
+      <title>Messenger for Windows: Install a Focused Desktop App</title>
+      <link>https://messengerdesktop.vercel.app/blog/messenger-for-windows</link>
+      <guid isPermaLink="true">https://messengerdesktop.vercel.app/blog/messenger-for-windows</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed MSI, choose alerts and keep the Facebook feed out of the way.</description>
+      <category>Guides</category>
+    </item>
     <item>
       <title>How to Recover Your Facebook, Instagram or Meta Account</title>
       <link>https://messengerdesktop.vercel.app/blog/recover-facebook-instagram-meta-account</link>

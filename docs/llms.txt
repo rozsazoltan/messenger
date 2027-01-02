@@ -4,7 +4,7 @@ url: "https://messengerdesktop.vercel.app"
 type: "site_index"
 site_index: "/llms.txt"
 keyword_index: "/llms/keywords.txt"
-content_updated: "2026-12-30"
+content_updated: "2027-01-02"
 ---
 
 # Messenger Next
@@ -28,9 +28,9 @@ Use the [keyword index](/llms/keywords.txt) for an alphabetical topic lookup.
 
 ## Platform guides
 
-- [Install Messenger Next on Windows](/windows): Install Messenger Next on Windows with WinGet or the direct MSI installer.
-- [Install Messenger Next on macOS](/macos): Install Messenger Next on macOS with the universal DMG or Homebrew stable channel.
-- [Install Messenger Next on Linux](/linux): Install Messenger Next on Linux with architecture-aware DEB, RPM, Arch, or AppImage packages.
+- [Messenger for Windows: Download & Install Messenger Next](/windows): Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed 64-bit MSI and skip the Facebook feed.
+- [Messenger for macOS: Download & Install Messenger Next](/macos): Use Messenger on macOS in its own window with Messenger Next. Download the universal DMG for Apple silicon and Intel Macs and skip the Facebook feed.
+- [Messenger for Linux: Download & Install Messenger Next](/linux): Use Messenger on Linux in its own window with Messenger Next. Install stable DEB, RPM, Arch or AppImage packages for x86_64 and ARM64.
 
 ## Project and policies
 
@@ -54,6 +54,8 @@ Use the [keyword index](/llms/keywords.txt) for an alphabetical topic lookup.
 
 ## Guides
 
+- [Messenger Desktop Keyboard Shortcuts: The Complete List](/blog/messenger-desktop-keyboard-shortcuts): Learn Messenger keyboard shortcuts for Windows, macOS and Linux: switch conversations, search chats, focus the composer, open downloads, zoom and reload.
+- [Messenger for Windows: Install a Focused Desktop App](/blog/messenger-for-windows): Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed MSI, choose alerts and keep the Facebook feed out of the way.
 - [Why Does Messenger Keep Asking for a PIN?](/blog/messenger-pin): Learn when Messenger needs a six-digit PIN, why the prompt can return on desktop and how to look for recovery options without erasing stored chats.
 - [Messenger vs. Facebook: What’s the Difference?](/blog/messenger-vs-facebook): Find out who can see a Messenger reply, where Facebook comments appear and how to open your inbox on a computer without scrolling through the feed.
 - [How to Use Multiple Messenger Accounts on Desktop](/blog/multiple-messenger-accounts-desktop): Keep two Messenger accounts signed in, open their inboxes side by side or switch in one window. Set which profiles open when Messenger Next starts.

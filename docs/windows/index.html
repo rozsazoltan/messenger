@@ -5,21 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Install Messenger Next on Windows with WinGet or the direct MSI installer."
+      content="Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed 64-bit MSI and skip the Facebook feed."
     />
     <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://messengerdesktop.vercel.app/windows" />
-    <meta property="og:title" content="Install Messenger Next on Windows" />
+    <meta
+      property="og:title"
+      content="Messenger for Windows: Download &amp; Install Messenger Next"
+    />
     <meta
       property="og:description"
-      content="Install Messenger Next on Windows with WinGet or the direct MSI installer."
+      content="Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed 64-bit MSI and skip the Facebook feed."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
       content="https://messengerdesktop.vercel.app/windows"
     />
-    <title>Install Messenger Next on Windows | Messenger Next</title>
+    <title>Messenger for Windows: Download &amp; Install Messenger Next</title>
     <link rel="icon" href="../assets/messenger.png" type="image/png" />
     <script src="../boot.js"></script>
     <link rel="stylesheet" href="../tokens.css" />
@@ -30,41 +33,64 @@
     <meta property="og:locale" content="en_US" />
     <meta
       property="og:image"
-      content="https://messengerdesktop.vercel.app/assets/og/5dd93475683366ebfeab.png"
+      content="https://messengerdesktop.vercel.app/assets/og/065dd9a6c402c5514c43.png"
     />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Install Messenger Next on Windows | Messenger Next"
+      content="Messenger for Windows: Download &amp; Install Messenger Next"
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Install Messenger Next on Windows" />
+    <meta
+      name="twitter:title"
+      content="Messenger for Windows: Download &amp; Install Messenger Next"
+    />
     <meta
       name="twitter:description"
-      content="Install Messenger Next on Windows with WinGet or the direct MSI installer."
+      content="Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed 64-bit MSI and skip the Facebook feed."
     />
     <meta
       name="twitter:image"
-      content="https://messengerdesktop.vercel.app/assets/og/5dd93475683366ebfeab.png"
+      content="https://messengerdesktop.vercel.app/assets/og/065dd9a6c402c5514c43.png"
     />
     <meta
       name="twitter:image:alt"
-      content="Install Messenger Next on Windows | Messenger Next"
+      content="Messenger for Windows: Download &amp; Install Messenger Next"
     />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Install Messenger Next on Windows",
-        "description": "Install Messenger Next on Windows with WinGet or the direct MSI installer.",
+        "name": "Messenger for Windows: Download & Install Messenger Next",
+        "description": "Use Messenger on Windows in its own window with Messenger Next. Install with WinGet or the signed 64-bit MSI and skip the Facebook feed.",
         "url": "https://messengerdesktop.vercel.app/windows",
         "inLanguage": "en",
         "isPartOf": {
           "@type": "WebSite",
           "name": "Messenger Next",
           "url": "https://messengerdesktop.vercel.app/"
+        },
+        "mainEntity": {
+          "@type": "SoftwareApplication",
+          "name": "Messenger Next",
+          "url": "https://messengerdesktop.vercel.app/",
+          "description": "A lightweight, distraction-free Messenger desktop app for Windows, macOS, and Linux.",
+          "applicationCategory": "CommunicationApplication",
+          "operatingSystem": "Windows",
+          "installUrl": "https://messengerdesktop.vercel.app/windows",
+          "downloadUrl": "https://github.com/rozsazoltan/messenger/releases/latest/download/messenger-next.msi",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Messenger Next",
+            "url": "https://messengerdesktop.vercel.app/"
+          }
         }
       }
     </script>
@@ -352,17 +378,14 @@
               aria-hidden="true"
             ></span>
             <h1>
-              <span class="platform-title-phrase"
-                >Install
-                <span class="platform-app-name">Messenger Next</span></span
-              >
-              <span class="platform-title-phrase">on Windows.</span>
+              <span class="platform-title-phrase">Messenger for</span>
+              <span class="platform-title-phrase">Windows.</span>
             </h1>
           </div>
           <p class="lead">
-            Choose the Windows package manager or download the direct MSI. Both
-            install the stable release; neither depends on browser platform
-            detection.
+            Install Messenger Next, a free and focused Messenger desktop app for
+            Windows. Start with WinGet or download the signed 64-bit MSI, then
+            sign in with your Facebook account.
           </p>
         </header>
         <nav class="platform-switcher" aria-label="Choose your platform">
@@ -428,6 +451,62 @@
             Use <kbd>F2</kbd> in Messenger Next to check for updates. WinGet
             publishes stable releases. Microsoft Store distribution is planned
             and is not available yet.
+          </p>
+        </section>
+        <section
+          class="seo-section platform-note"
+          aria-labelledby="windows-focused"
+        >
+          <p class="eyebrow">Focused desktop app</p>
+          <h2 id="windows-focused">
+            Messenger on Windows without the extra tabs
+          </h2>
+          <p>
+            Messenger Next opens your conversations in their own desktop window
+            instead of among browser tabs. It leaves the Facebook feed, Reels
+            and Facebook Marketplace outside, and uses the system WebView2
+            runtime rather than bundling another browser engine.
+          </p>
+          <p>
+            The app supports native Windows notifications or badge-only mode,
+            system tray and startup controls, and keyboard shortcuts. It needs a
+            full Facebook account and an internet connection.
+          </p>
+          <p>
+            Read the
+            <a href="/blog/messenger-for-windows">Messenger for Windows guide</a
+            >, compare
+            <a href="/blog/messenger-next-vs-fmess">Messenger Next with fMess</a
+            >, or set up
+            <a href="/blog/multiple-messenger-accounts-desktop"
+              >multiple accounts with profiles</a
+            >.
+          </p>
+        </section>
+        <section
+          class="seo-section platform-note"
+          aria-labelledby="windows-faq"
+        >
+          <p class="eyebrow">Common questions</p>
+          <h2 id="windows-faq">Messenger for Windows FAQ</h2>
+          <h3>Do I need the Facebook website open?</h3>
+          <p>
+            No. Messenger Next opens its own window for messages. You still need
+            a Facebook account and an internet connection.
+          </p>
+          <h3>Can I install Messenger Next without WinGet?</h3>
+          <p>
+            Yes. Download the signed 64-bit MSI above and follow the installer
+            steps. Choose either WinGet or the MSI; you do not need both.
+          </p>
+          <h3>Can I use two Messenger accounts on Windows?</h3>
+          <p>
+            Yes. The v1.10 prerelease adds profiles for separate sign-ins and
+            side-by-side windows. The
+            <a href="/blog/multiple-messenger-accounts-desktop"
+              >multiple accounts guide</a
+            >
+            walks through the setup.
           </p>
         </section>
       </article>
